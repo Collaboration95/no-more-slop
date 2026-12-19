@@ -183,7 +183,7 @@ html.print .slide{position:relative;visibility:visible;break-after:page;page-bre
 .pk-demo{position:absolute;left:100px;top:88px;z-index:20;margin:0;font-size:92px;font-weight:800;letter-spacing:-.03em;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
 .pk-h{color:#fff;font-size:72px;margin:0 0 28px}
 .pk-list{columns:4;color:#fff;font-size:18px;line-height:1.3;margin:0;padding:0;list-style:none}
-.pk-list li{break-inside:avoid}.pk-list i{display:inline-block;width:52px;font-style:normal;opacity:.6}.pk-list em{opacity:.55;margin-left:8px;font-size:15px}
+.pk-list a{color:inherit}.pk-list li{break-inside:avoid}.pk-list i{display:inline-block;width:52px;font-style:normal;opacity:.6}.pk-list em{opacity:.55;margin-left:8px;font-size:15px}
 
 /* lib/alpine.css */
 .sc-alpine{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict;
@@ -1704,60 +1704,48 @@ html.print #s16 .rv-swarm-glow{transition:none}
 #s59 h2{position:relative;color:var(--ink-auto,#fff)}
 #s59 .cy-pan-sub{position:relative;margin-top:26px;font-size:40px;font-weight:550;letter-spacing:-.02em;color:var(--ink-auto,#fff);opacity:.9}
 
-/* 60-pan-hdb.html */
-#s60 .cy-hdb-h{position:relative;color:var(--ink-auto,#fff);font-size:88px;text-shadow:0 2px 30px rgba(2,10,18,.3)}
+/* 60-point-field.html */
 
-/* 61-pan-laundry.html */
-#s61 .cy-ld-h{position:relative;color:var(--ink-auto,#14161E);font-size:92px}
+#s60{--field:linear-gradient(180deg,#1B3366,#20295E);--brand:var(--deck-brand,#FF8A4C);--brand-2:var(--deck-brand-2,#7EF0B5)}
+#s60{background:radial-gradient(1300px 700px at 50% 46%,color-mix(in oklab,var(--brand-2) 15%,transparent),transparent 70%),var(--field)}
+#s60 svg.mark{display:none}
+#s60 .cy-pf-sub{position:absolute;left:0;right:0;top:816px;text-align:center;font-size:44px;font-weight:600;letter-spacing:-.02em;color:var(--ink-auto,#fff);opacity:.88}
 
-/* 62-pan-school.html */
-#s62 .cy-sc-h{position:relative;color:var(--ink-auto,#2B2350);font-size:92px}
+/* 61-powers-of-ten.html */
 
-/* 63-pan-street.html */
-#s63 .cy-ps-h{position:relative;color:var(--ink-auto,#fff);font-size:84px;text-shadow:0 8px 30px rgba(40,10,50,.35)}
+#s61{--field:#163a66;--brand:var(--deck-brand,#ffb36b);--brand-2:var(--deck-brand-2,#7fe0c0)}
+#s61 h2{position:relative;color:var(--ink-auto,#fff)}
+#s61 .cy-powers-of-ten-sub{position:relative;margin-top:26px;font-size:40px;font-weight:550;letter-spacing:-.02em;color:var(--ink-auto,#fff);opacity:.9}
+#s61 .cy-powers-of-ten-bar{left:100px;bottom:80px}
+#s61 .cy-powers-of-ten-vf{width:140px;height:96px;--l:28px;--w:3px}
 
-/* 64-point-field.html */
+/* 62-red-thread.html */
+#s62{--field:linear-gradient(180deg,#7A2319,#8E2D20)}
+#s62 .tg{position:absolute;top:470px;z-index:2;padding:40px 56px;background:#FFFDF7;color:#2B2620;border:5px solid #2B2620;border-radius:28px;box-shadow:7px 9px 0 rgba(30,22,16,.55);font:800 56px/1 var(--f)}
 
-#s64{--field:linear-gradient(180deg,#1B3366,#20295E);--brand:var(--deck-brand,#FF8A4C);--brand-2:var(--deck-brand-2,#7EF0B5)}
-#s64{background:radial-gradient(1300px 700px at 50% 46%,color-mix(in oklab,var(--brand-2) 15%,transparent),transparent 70%),var(--field)}
-#s64 svg.mark{display:none}
-#s64 .cy-pf-sub{position:absolute;left:0;right:0;top:816px;text-align:center;font-size:44px;font-weight:600;letter-spacing:-.02em;color:var(--ink-auto,#fff);opacity:.88}
+/* 63-ruler-beam.html */
+#s63{--field:linear-gradient(180deg,#1F6B5A,#1A5F6C)}
+#s63 .on{position:absolute;left:380px;bottom:76px;width:440px;padding:22px 28px;font:600 34px/1.2 var(--f)}
 
-/* 65-powers-of-ten.html */
+/* 64-stitch-field.html */
+#s64{--field:linear-gradient(180deg,#24335F,#1B2652);background:var(--sf-aida) 0 0/20px 20px,var(--field)}
+#s64 .cy-sf-sub{position:absolute;left:100px;top:960px;font-size:36px;font-weight:600;color:var(--ink-auto,#fff);z-index:1}
 
-#s65{--field:#163a66;--brand:var(--deck-brand,#ffb36b);--brand-2:var(--deck-brand-2,#7fe0c0)}
-#s65 h2{position:relative;color:var(--ink-auto,#fff)}
-#s65 .cy-powers-of-ten-sub{position:relative;margin-top:26px;font-size:40px;font-weight:550;letter-spacing:-.02em;color:var(--ink-auto,#fff);opacity:.9}
-#s65 .cy-powers-of-ten-bar{left:100px;bottom:80px}
-#s65 .cy-powers-of-ten-vf{width:140px;height:96px;--l:28px;--w:3px}
+/* 65-traveller.html */
 
-/* 66-red-thread.html */
-#s66{--field:linear-gradient(180deg,#7A2319,#8E2D20)}
-#s66 .tg{position:absolute;top:470px;z-index:2;padding:40px 56px;background:#FFFDF7;color:#2B2620;border:5px solid #2B2620;border-radius:28px;box-shadow:7px 9px 0 rgba(30,22,16,.55);font:800 56px/1 var(--f)}
+#s65{--field:linear-gradient(180deg,#2E49D6,#3A3FCC);--brand:var(--deck-brand,#FFFFFF);--brand-2:var(--deck-brand-2,#FF7A8A)}
+#s65{background:radial-gradient(color-mix(in oklab,var(--ink-auto,#fff) 10%,transparent) 1.6px,transparent 2.2px) 0 0/48px 48px,radial-gradient(1100px 700px at 76% 30%,color-mix(in oklab,var(--brand) 16%,transparent),transparent 70%),var(--field)}
+#s65 h2{color:var(--ink-auto,#fff)}
+#s65 .cy-tr-sub{margin-top:26px;font-size:40px;font-weight:550;letter-spacing:-.02em;color:var(--ink-auto,#fff);opacity:.9}
 
-/* 67-ruler-beam.html */
-#s67{--field:linear-gradient(180deg,#1F6B5A,#1A5F6C)}
-#s67 .on{position:absolute;left:380px;bottom:76px;width:440px;padding:22px 28px;font:600 34px/1.2 var(--f)}
-
-/* 68-stitch-field.html */
-#s68{--field:linear-gradient(180deg,#24335F,#1B2652);background:var(--sf-aida) 0 0/20px 20px,var(--field)}
-#s68 .cy-sf-sub{position:absolute;left:100px;top:960px;font-size:36px;font-weight:600;color:var(--ink-auto,#fff);z-index:1}
-
-/* 69-traveller.html */
-
-#s69{--field:linear-gradient(180deg,#2E49D6,#3A3FCC);--brand:var(--deck-brand,#FFFFFF);--brand-2:var(--deck-brand-2,#FF7A8A)}
-#s69{background:radial-gradient(color-mix(in oklab,var(--ink-auto,#fff) 10%,transparent) 1.6px,transparent 2.2px) 0 0/48px 48px,radial-gradient(1100px 700px at 76% 30%,color-mix(in oklab,var(--brand) 16%,transparent),transparent 70%),var(--field)}
-#s69 h2{color:var(--ink-auto,#fff)}
-#s69 .cy-tr-sub{margin-top:26px;font-size:40px;font-weight:550;letter-spacing:-.02em;color:var(--ink-auto,#fff);opacity:.9}
-
-/* 70-two-dots.html */
-#s70{--field:var(--f1)}
-#s70 .stat{position:absolute;left:1120px;width:760px;top:548px;text-align:center}
-#s70 .num{font:700 168px/1 var(--f);letter-spacing:-.03em;color:var(--friend-hi);font-variant-numeric:tabular-nums}
-#s70 .lab{margin:18px auto 0;width:720px;font:600 31px/1.22 var(--f);color:#fff}
-#s70 .cap{margin-top:16px}
-#s70 .ans{position:absolute;left:0;right:0;top:948px;text-align:center;font:600 46px/1.1 var(--f);color:#fff}
-#s70 .ans b{color:var(--you-hi);font-weight:700}
+/* 66-two-dots.html */
+#s66{--field:var(--f1)}
+#s66 .stat{position:absolute;left:1120px;width:760px;top:548px;text-align:center}
+#s66 .num{font:700 168px/1 var(--f);letter-spacing:-.03em;color:var(--friend-hi);font-variant-numeric:tabular-nums}
+#s66 .lab{margin:18px auto 0;width:720px;font:600 31px/1.22 var(--f);color:#fff}
+#s66 .cap{margin-top:16px}
+#s66 .ans{position:absolute;left:0;right:0;top:948px;text-align:center;font:600 46px/1.1 var(--f);color:#fff}
+#s66 .ans b{color:var(--you-hi);font-weight:700}
 </style>
 </head>
 <body>
@@ -1784,7 +1772,7 @@ html.print #s16 .rv-swarm-glow{transition:none}
 
 <section class="slide" id="s0" aria-label="Pack gallery">
   <h1 class="pk-h">Pack gallery · 54 items</h1>
-  <ol class="pk-list"><li><i>1</i>Block word<em>reveals</em></li><li><i>2</i>Constellation<em>reveals</em></li><li><i>3</i>Fill<em>reveals</em></li><li><i>4</i>Fold<em>reveals</em></li><li><i>5</i>Gift box<em>reveals</em></li><li><i>6</i>Grow<em>reveals</em></li><li><i>7</i>Headlamp at first light<em>reveals</em></li><li><i>8</i>Neon sign<em>reveals</em></li><li><i>9</i>Pixel build<em>reveals</em></li><li><i>10</i>Plate drop<em>reveals</em></li><li><i>11</i>Punch-print<em>reveals</em></li><li><i>12</i>Scan<em>reveals</em></li><li><i>13</i>Split-flap board<em>reveals</em></li><li><i>14</i>Rubber stamp<em>reveals</em></li><li><i>15</i>Surface<em>reveals</em></li><li><i>16</i>Swarm word<em>reveals</em></li><li><i>17</i>Terminal<em>reveals</em></li><li><i>18</i>Tile and stroke<em>reveals</em></li><li><i>19</i>Train<em>reveals</em></li><li><i>20</i>VCR play<em>reveals</em></li><li><i>21</i>Washer tumble<em>reveals</em></li><li><i>22</i>Alpine<em>scenes · tod 0.1</em></li><li><i>23</i>Alpine<em>scenes · tod 0.5</em></li><li><i>24</i>Alpine<em>scenes · tod 0.9</em></li><li><i>25</i>Neon rain<em>scenes · tod 0.1</em></li><li><i>26</i>Neon rain<em>scenes · tod 0.5</em></li><li><i>27</i>Neon rain<em>scenes · tod 0.9</em></li><li><i>28</i>Desert road<em>scenes · tod 0.1</em></li><li><i>29</i>Desert road<em>scenes · tod 0.5</em></li><li><i>30</i>Desert road<em>scenes · tod 0.9</em></li><li><i>31</i>Fireflies<em>scenes · tod 0.1</em></li><li><i>32</i>Fireflies<em>scenes · tod 0.5</em></li><li><i>33</i>Fireflies<em>scenes · tod 0.9</em></li><li><i>34</i>Harbour<em>scenes · tod 0.1</em></li><li><i>35</i>Harbour<em>scenes · tod 0.5</em></li><li><i>36</i>Harbour<em>scenes · tod 0.9</em></li><li><i>37</i>Orbit<em>scenes · tod 0.1</em></li><li><i>38</i>Orbit<em>scenes · tod 0.5</em></li><li><i>39</i>Orbit<em>scenes · tod 0.9</em></li><li><i>40</i>Pixel town<em>scenes · tod 0.1</em></li><li><i>41</i>Pixel town<em>scenes · tod 0.5</em></li><li><i>42</i>Pixel town<em>scenes · tod 0.9</em></li><li><i>43</i>Rain window<em>scenes · tod 0.1</em></li><li><i>44</i>Rain window<em>scenes · tod 0.5</em></li><li><i>45</i>Rain window<em>scenes · tod 0.9</em></li><li><i>46</i>Saturday evening<em>scenes · tod 0.1</em></li><li><i>47</i>Saturday evening<em>scenes · tod 0.5</em></li><li><i>48</i>Saturday evening<em>scenes · tod 0.9</em></li><li><i>49</i>Balance<em>stories</em></li><li><i>50</i>Conveyor<em>stories</em></li><li><i>51</i>Crossing<em>stories</em></li><li><i>52</i>Magnify<em>stories</em></li><li><i>53</i>Paywall bump<em>stories</em></li><li><i>54</i>Squeeze<em>stories</em></li><li><i>55</i>Strike list<em>stories</em></li><li><i>56</i>Two accounts<em>stories</em></li><li><i>57</i>Floor plan<em>carry</em></li><li><i>58</i>Glyph swarm<em>carry</em></li><li><i>59</i>Panorama camera<em>carry</em></li><li><i>60</i>HDB estate at night (panorama scene for carry/pan)<em>carry</em></li><li><i>61</i>Laundry day (HDB façade panorama for carry/pan)<em>carry</em></li><li><i>62</i>School afternoon (panorama scene for carry/pan)<em>carry</em></li><li><i>63</i>Pasar street (panorama scene for carry/pan)<em>carry</em></li><li><i>64</i>Point field<em>carry</em></li><li><i>65</i>Powers of ten<em>carry</em></li><li><i>66</i>Red thread<em>carry</em></li><li><i>67</i>Ruler beam<em>carry</em></li><li><i>68</i>Stitch field<em>carry</em></li><li><i>69</i>Traveller<em>carry</em></li><li><i>70</i>Two dots<em>carry</em></li></ol>
+  <ol class="pk-list"><li><i>1</i>Block word<em>reveals</em></li><li><i>2</i>Constellation<em>reveals</em></li><li><i>3</i>Fill<em>reveals</em></li><li><i>4</i>Fold<em>reveals</em></li><li><i>5</i>Gift box<em>reveals</em></li><li><i>6</i>Grow<em>reveals</em></li><li><i>7</i>Headlamp at first light<em>reveals</em></li><li><i>8</i>Neon sign<em>reveals</em></li><li><i>9</i>Pixel build<em>reveals</em></li><li><i>10</i>Plate drop<em>reveals</em></li><li><i>11</i>Punch-print<em>reveals</em></li><li><i>12</i>Scan<em>reveals</em></li><li><i>13</i>Split-flap board<em>reveals</em></li><li><i>14</i>Rubber stamp<em>reveals</em></li><li><i>15</i>Surface<em>reveals</em></li><li><i>16</i>Swarm word<em>reveals</em></li><li><i>17</i>Terminal<em>reveals</em></li><li><i>18</i>Tile and stroke<em>reveals</em></li><li><i>19</i>Train<em>reveals</em></li><li><i>20</i>VCR play<em>reveals</em></li><li><i>21</i>Washer tumble<em>reveals</em></li><li><i>22</i>Alpine<em>scenes · tod 0.1</em></li><li><i>23</i>Alpine<em>scenes · tod 0.5</em></li><li><i>24</i>Alpine<em>scenes · tod 0.9</em></li><li><i>25</i>Neon rain<em>scenes · tod 0.1</em></li><li><i>26</i>Neon rain<em>scenes · tod 0.5</em></li><li><i>27</i>Neon rain<em>scenes · tod 0.9</em></li><li><i>28</i>Desert road<em>scenes · tod 0.1</em></li><li><i>29</i>Desert road<em>scenes · tod 0.5</em></li><li><i>30</i>Desert road<em>scenes · tod 0.9</em></li><li><i>31</i>Fireflies<em>scenes · tod 0.1</em></li><li><i>32</i>Fireflies<em>scenes · tod 0.5</em></li><li><i>33</i>Fireflies<em>scenes · tod 0.9</em></li><li><i>34</i>Harbour<em>scenes · tod 0.1</em></li><li><i>35</i>Harbour<em>scenes · tod 0.5</em></li><li><i>36</i>Harbour<em>scenes · tod 0.9</em></li><li><i>37</i>Orbit<em>scenes · tod 0.1</em></li><li><i>38</i>Orbit<em>scenes · tod 0.5</em></li><li><i>39</i>Orbit<em>scenes · tod 0.9</em></li><li><i>40</i>Pixel town<em>scenes · tod 0.1</em></li><li><i>41</i>Pixel town<em>scenes · tod 0.5</em></li><li><i>42</i>Pixel town<em>scenes · tod 0.9</em></li><li><i>43</i>Rain window<em>scenes · tod 0.1</em></li><li><i>44</i>Rain window<em>scenes · tod 0.5</em></li><li><i>45</i>Rain window<em>scenes · tod 0.9</em></li><li><i>46</i>Saturday evening<em>scenes · tod 0.1</em></li><li><i>47</i>Saturday evening<em>scenes · tod 0.5</em></li><li><i>48</i>Saturday evening<em>scenes · tod 0.9</em></li><li><i>49</i>Balance<em>stories</em></li><li><i>50</i>Conveyor<em>stories</em></li><li><i>51</i>Crossing<em>stories</em></li><li><i>52</i>Magnify<em>stories</em></li><li><i>53</i>Paywall bump<em>stories</em></li><li><i>54</i>Squeeze<em>stories</em></li><li><i>55</i>Strike list<em>stories</em></li><li><i>56</i>Two accounts<em>stories</em></li><li><i>57</i>Floor plan<em>carry</em></li><li><i>58</i>Glyph swarm<em>carry</em></li><li><i>59</i>Panorama camera<em>carry</em></li><li><i>60</i>Point field<em>carry</em></li><li><i>61</i>Powers of ten<em>carry</em></li><li><i>62</i>Red thread<em>carry</em></li><li><i>63</i>Ruler beam<em>carry</em></li><li><i>64</i>Stitch field<em>carry</em></li><li><i>65</i>Traveller<em>carry</em></li><li><i>66</i>Two dots<em>carry</em></li><li><i>↗</i><a href="pan-hdb/index.html">HDB estate at night (panorama scene for carry/pan)</a><em>carry · own deck</em></li><li><i>↗</i><a href="pan-laundry/index.html">Laundry day (HDB façade panorama for carry/pan)</a><em>carry · own deck</em></li><li><i>↗</i><a href="pan-school/index.html">School afternoon (panorama scene for carry/pan)</a><em>carry · own deck</em></li><li><i>↗</i><a href="pan-street/index.html">Pasar street (panorama scene for carry/pan)</a><em>carry · own deck</em></li></ol>
 </section>
 
 <section class="slide" id="s1" aria-label="Lumen">
@@ -3304,31 +3292,7 @@ html.print #s16 .rv-swarm-glow{transition:none}
   <div class="pk-cap"><b>Panorama camera</b> · carry/pan<br><span>pitches that are a journey or a place: travel, logistics, mobility, climate, a user's day, a timeline; one wide world the camera travels through, slide by slide, first light to dusk.</span></div>
 </section>
 
-<section class="slide" id="s60" aria-label="Lumen at 1:14 am">
-  <h2 class="cy-hdb-h">Lumen is still awake.</h2>
-  <aside class="notes"><b>Say</b>One estate, one night: every slide is a stop along it.</aside>
-  <div class="pk-cap"><b>HDB estate at night (panorama scene for carry/pan)</b> · carry/pan-hdb<br><span>youth, wellbeing, community, messaging and safety products in Singapore: one estate walked from 1:14 am blue-teal night to a 6:45 am apricot-pink morning, with one lit window that belongs to the story.</span></div>
-</section>
-
-<section class="slide" id="s61" aria-label="Lumen on laundry day">
-  <h2 class="cy-ld-h">Lumen on laundry day.</h2>
-  <aside class="notes"><b>Say</b>One block, one day: every slide is a stop along its laundry side.</aside>
-  <div class="pk-cap"><b>Laundry day (HDB façade panorama for carry/pan)</b> · carry/pan-laundry<br><span>youth, care, community, family, home and neighbourhood products in Singapore or Southeast Asia: one long HDB kitchen-side façade with bamboo poles and the day's washing, Saturday morning to dusk, with a quiet rain stop for a safety slide.</span></div>
-</section>
-
-<section class="slide" id="s62" aria-label="Lumen after the bell">
-  <h2 class="cy-sc-h">Lumen starts after the bell.</h2>
-  <aside class="notes"><b>Say</b>One school afternoon: every slide is a stop along it.</aside>
-  <div class="pk-cap"><b>School afternoon (panorama scene for carry/pan)</b> · carry/pan-school<br><span>youth, education, wellbeing and campus products in Singapore or SEA: one school afternoon after the bell, corridor → covered walkway → services wing → canteen, humid teal → golden → lavender dusk.</span></div>
-</section>
-
-<section class="slide" id="s63" aria-label="Lumen on the street">
-  <h2 class="cy-ps-h">Lumen lights up the street.</h2>
-  <aside class="notes"><b>Say</b>One street, one evening: every slide is a stop along it.</aside>
-  <div class="pk-cap"><b>Pasar street (panorama scene for carry/pan)</b> · carry/pan-street<br><span>consumer, commerce, food and local-seller products in Southeast Asia: one evening street of KL shophouses, golden hour to night.</span></div>
-</section>
-
-<section class="slide" id="s64" aria-label="Lumen">
+<section class="slide" id="s60" aria-label="Lumen">
   <canvas class="cy-pf" aria-hidden="true"></canvas>
   <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 16.5l5.5-6.5 4 4L20 5.5"/><path pathLength="1" d="M20 5.51v-.02"/></svg>
   <p class="cy-pf-sub">Every dot is one team that ships with it.</p>
@@ -3336,7 +3300,7 @@ html.print #s16 .rv-swarm-glow{transition:none}
   <div class="pk-cap"><b>Point field</b> · carry/point-field<br><span>any product with real rows (users, cells, orders, events, repos): the data itself is the visual, and the same points become each slide's figure. The hr-2026 v4 device, the user's pick.</span></div>
 </section>
 
-<section class="slide" id="s65" aria-label="See the whole picture">
+<section class="slide" id="s61" aria-label="See the whole picture">
   <h2>See the whole picture.</h2>
   <p class="cy-powers-of-ten-sub">Lumen starts from everything at once.</p>
   <div class="cy-powers-of-ten-vf"><i></i></div>
@@ -3345,13 +3309,13 @@ html.print #s16 .rv-swarm-glow{transition:none}
   <div class="pk-cap"><b>Powers of ten</b> · carry/powers-of-ten<br><span>pitches whose story is a change of scale: maps, geo, climate, satellites, data at many resolutions, a fleet down to one vehicle, a codebase down to one line; every slide is a view of one world, and a forward step zooms there.</span></div>
 </section>
 
-<section class="slide" id="s66">
+<section class="slide" id="s62">
   <svg class="thr" data-needle data-d="M-20 420 Q 960 500 1940 420"></svg>
   <div class="tg" style="left:520px">Lumen</div><div class="tg" style="left:1180px">tag</div>
   <div class="pk-cap"><b>Red thread</b> · carry/red-thread<br><span>products about making, stitching, tags, care, craft or a single connection that runs through a story (Care Label v1); any deck that wants one unbroken line as its carry and its connector</span></div>
 </section>
 
-<section class="slide" id="s67">
+<section class="slide" id="s63">
   <h2>Lumen weighs the reply.</h2>
   <div class="cy-ruler-beam" data-tilt="0" data-path="7@0,0@.6" data-clack>
     <div class="card on">a choice, not pity</div>
@@ -3359,20 +3323,20 @@ html.print #s16 .rv-swarm-glow{transition:none}
   <div class="pk-cap"><b>Ruler beam</b> · carry/ruler-beam<br><span>products about balance, tone, fairness or judgement (a coach, a moderation tool, a budget that has to balance): a wooden ruler on an eraser along the bottom of every slide tilts to each slide's mood and clacks level when the story resolves. Best on tabletop / desk / tactile decks.</span></div>
 </section>
 
-<section class="slide" id="s68" aria-label="Lumen">
+<section class="slide" id="s64" aria-label="Lumen">
   <p class="cy-sf-sub">941 of 1,000 stitches, crossed.</p>
   <aside class="notes"><b>Say</b>Every figure in this deck is made of the same thousand stitches.</aside>
   <div class="pk-cap"><b>Stitch field</b> · carry/stitch-field<br><span>products about care, craft, textiles, labels or anything 'made by hand': the slide is a dyed aida cloth and every figure (wordmark, ratio block, tag outline, calendar strip, QR) is made of the same 1,000 cross-stitches that unpick and re-stitch on each forward step. Born in Care Label v4 (Youth Impact Hack 2026).</span></div>
 </section>
 
-<section class="slide" id="s69" aria-label="Write it once">
+<section class="slide" id="s65" aria-label="Write it once">
   <h2>Write it once.</h2>
   <p class="cy-tr-sub">Lumen sends it everywhere it needs to go.</p>
   <aside class="notes"><b>Say</b>You write the update once. Lumen takes it from there.</aside>
   <div class="pk-cap"><b>Traveller</b> · carry/traveller<br><span>messaging, sending, delivery, routing, handoff products (a paper plane, a parcel, a tag): one object carries the story from slide to slide and lands on the thing that matters.</span></div>
 </section>
 
-<section class="slide" id="s70" aria-label="Walking in alone is hard. Asking a friend feels weak.">
+<section class="slide" id="s66" aria-label="Walking in alone is hard. Asking a friend feels weak.">
   <h2 class="hl">One dot alone at a door.</h2>
   <div class="stat" data-enter style="--t:.55">
     <div class="num"><span class="count" data-to="35.1" data-dec="1" data-from="12">35.1</span>%</div>
@@ -5516,6 +5480,8 @@ html.print #s16 .rv-swarm-glow{transition:none}
     slide(id, o = {}) {
       const el = document.getElementById(id)
       if (!el) return
+      /* a slide past the last view (a long deck, or the pack gallery) gets views that keep walking right */
+      for (const n = +id.slice(1); VIEW.length <= n;) { const l = VIEW[VIEW.length - 1]; VIEW.push([l[0] + 1500, [140, 40, 260, 120, 520, 380][VIEW.length % 6]]); route = null }
       let c = el.querySelector(':scope>canvas.cy-floor-plan')
       if (!c) { c = document.createElement('canvas'); c.className = 'cy-floor-plan'; el.prepend(c) }
       c.width = W; c.height = H; c.setAttribute('aria-hidden', 'true')
@@ -9350,691 +9316,6 @@ html.print #s16 .rv-swarm-glow{transition:none}
 ;
 </script>
 <script>
-/* lib/school.js */
-;/* Plus-One v1 "After the bell" · the one panorama the camera pans along (a scene for Pack.pan).
-   One Singapore school afternoon, side elevation, world x 0 … 13620 at depth 1, y 0 … 1340:
-     corridor (0 – 5000) → covered walkway (5000 – 8300) → student-services wing (8300 – 10500) → canteen (10500 – end)
-   Sky: humid teal afternoon → golden 5 pm → rose → lavender dusk, following the camera. The headline zone (y < 380)
-   is always open sky; the eave sits at y 398 – 452 everywhere; floors start at y 905.
-   Brand style throughout: flat fills, 3 px ink outlines (#2B2350), Pango terracotta trim, terrazzo chips in the
-   brand colours. Actors on the one clock: ceiling fans, an MRT on the far viaduct, students walking in pairs across
-   the field, rain-tree leaves falling, two mynahs, clouds, stars at dusk. Exposes window.School.STOPS. */
-;(() => {
-  const P = window.Pack.pan
-  const INK = '#2B2350', TERRA = '#E0703A', LAV = '#A6A8E8', MINT = '#7FD8A6'
-  const W = 13620
-  const STOPS = [0, 1000, 2100, 3200, 4400, 5600, 6800, 8000, 9300, 10500, 11700]
-  window.School = { STOPS }
-  const EAVE = 398, EAVE_B = 452, FLOOR = 905
-  const CORR = [-480, 4980], WALK = [4980, 8300], WING = [8300, 10500], CANT = [10500, W + 480]
-  const f1 = v => (+v).toFixed(1)
-  const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x
-  const rng = a => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 }
-  const hx = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16))
-  const mix = (a, b, t) => { const A = hx(a), B = hx(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join('') }
-  const ramp = (st, p) => { let i = 0; while (i < st.length - 2 && p > st[i + 1][0]) i++; const a = st[i], b = st[i + 1], t = clamp((p - a[0]) / (b[0] - a[0])); return a.slice(1).map((c, j) => mix(c, b[j + 1], t)) }
-  const O = `stroke="${INK}" stroke-width="3" stroke-linejoin="round"`
-
-  /* the sky: top, middle, horizon at journey progress p */
-  const SKY = [
-    [0, '#4FB3BE', '#8ED3CF', '#CFEBD6'],      /* 3:30 pm, humid teal haze */
-    [.3, '#5CB8C0', '#A9DCCB', '#EFE5B4'],
-    [.55, '#E5A24F', '#F3C273', '#FADFA0'],    /* golden 5 pm */
-    [.78, '#D9879A', '#EFA58C', '#F7C894'],    /* rose */
-    [1, '#6C63B4', '#A6A8E8', '#E9B9C6'],      /* lavender dusk */
-  ]
-  /* the light on the buildings (multiplied over everything below the headline zone) */
-  const TINT = [[0, '#D5EEEA', .28], [.3, '#E4F0E2', .22], [.55, '#FFD58E', .34], [.78, '#F6B3A6', .36], [1, '#A49BE0', .5]]
-  const tintAt = p => { let i = 0; while (i < TINT.length - 2 && p > TINT[i + 1][0]) i++; const a = TINT[i], b = TINT[i + 1], t = clamp((p - a[0]) / (b[0] - a[0])); return [mix(a[1], b[1], t), a[2] + (b[2] - a[2]) * t] }
-
-  /* ---------- pieces (depth-1 coordinates) ---------- */
-  const door = (x, w = 200, h = 370, col = '#B8774A') => `<g>
-    <rect x="${x - 8}" y="${FLOOR - h - 8}" width="${w + 16}" height="${h + 8}" fill="#E9DCC0" ${O}/>
-    <rect x="${x}" y="${FLOOR - h}" width="${w}" height="${h}" fill="${col}" ${O}/>
-    <rect x="${x + w * .2}" y="${FLOOR - h + 34}" width="${w * .6}" height="70" rx="4" fill="#A9D8E4" ${O}/>
-    <path d="M${x + w * .26} ${FLOOR - h + 90}l${w * .3} -48" stroke="#fff" stroke-opacity=".6" stroke-width="6"/>
-    <rect x="${x + w - 30}" y="${FLOOR - h * .48}" width="16" height="8" rx="4" fill="#C9CED6" ${O}/>
-    <rect x="${x + w * .12}" y="${FLOOR - h - 62}" width="${w * .76}" height="34" rx="8" fill="${INK}"/>
-    <rect x="${x + w * .2}" y="${FLOOR - h - 49}" width="${w * .5}" height="7" rx="3.5" fill="#FFF8EC" fill-opacity=".7"/></g>`
-  const louvre = (x, y, w = 250, h = 170, frame = '#3E8C7A') => {
-    let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="#9FD0DD" ${O}/>`
-    for (let k = 1; k < 9; k++) s += `<path d="M${x + 6} ${y + k * h / 9}h${w - 12}" stroke="${frame}" stroke-width="3" stroke-opacity=".55"/>`
-    s += `<path d="M${x + w / 2} ${y}v${h}" stroke="${frame}" stroke-width="5"/><path d="M${x + 30} ${y + h - 20}l70 -${h - 50}M${x + 64} ${y + h - 14}l40 -${h * .5}" stroke="#fff" stroke-opacity=".45" stroke-width="8"/>`
-    return s + `<rect x="${x - 10}" y="${y + h}" width="${w + 20}" height="12" rx="3" fill="#E9DCC0" ${O}/>`
-  }
-  const board = (x, y, w, h, R) => {
-    let s = `<rect x="${x - 10}" y="${y - 10}" width="${w + 20}" height="${h + 20}" rx="8" fill="#8A5A3A" ${O}/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#C98E55"/>`
-    const cols = ['#FFF1C9', '#D9F4E6', '#E6E6FB', '#FFE1CF', '#CDEBF5']
-    for (let k = 0; k < 4; k++) {
-      const px = x + 18 + k * (w - 36) / 4 + R() * 12, pw = (w - 36) / 4 - 16, ph = h * (.5 + R() * .35), py = y + 14 + R() * (h - ph - 24), rot = (R() - .5) * 8
-      s += `<g transform="rotate(${f1(rot)} ${f1(px + pw / 2)} ${f1(py)})"><rect x="${f1(px)}" y="${f1(py)}" width="${f1(pw)}" height="${f1(ph)}" fill="${cols[(k + (R() * 5 | 0)) % 5]}" stroke="${INK}" stroke-width="2"/>`
-      for (let l = 0; l < 4; l++) s += `<rect x="${f1(px + 8)}" y="${f1(py + 14 + l * 14)}" width="${f1(pw * (.4 + R() * .45))}" height="5" rx="2.5" fill="${INK}" fill-opacity=".3"/>`
-      s += `<circle cx="${f1(px + pw / 2)}" cy="${f1(py + 2)}" r="6" fill="${[TERRA, LAV, MINT, '#F2C94C'][k]}" stroke="${INK}" stroke-width="2"/></g>`
-    }
-    return s
-  }
-  const column = (x, top = EAVE_B, bot = FLOOR, col = '#EFE2C6') => `<rect x="${x}" y="${top}" width="44" height="${bot - top}" fill="${col}" ${O}/><rect x="${x - 6}" y="${bot - 26}" width="56" height="26" fill="${mix(col, INK, .12)}" ${O}/>`
-  const clock = (x, y, hh, mm) => {
-    const a = (hh % 12 + mm / 60) * 30 * Math.PI / 180, b = mm * 6 * Math.PI / 180
-    return `<circle cx="${x}" cy="${y}" r="30" fill="#fff" ${O}/><path d="M${x} ${y}L${f1(x + 15 * Math.sin(a))} ${f1(y - 15 * Math.cos(a))}M${x} ${y}L${f1(x + 22 * Math.sin(b))} ${f1(y - 22 * Math.cos(b))}" stroke="${INK}" stroke-width="3.5" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="3" fill="${TERRA}"/>`
-  }
-  const cooler = x => `<rect x="${x}" y="${FLOOR - 150}" width="80" height="150" rx="6" fill="#C9D2DA" ${O}/><rect x="${x + 10}" y="${FLOOR - 140}" width="60" height="22" rx="4" fill="#9AA6B2"/><path d="M${x + 40} ${FLOOR - 132}q10 -14 18 -2" stroke="#7FC8E6" stroke-width="4" fill="none"/><rect x="${x + 14}" y="${FLOOR - 98}" width="52" height="6" rx="3" fill="${INK}" fill-opacity=".25"/>`
-  const bin = x => `<path d="M${x} ${FLOOR - 92}h66l-6 92h-54z" fill="#3E8C7A" ${O}/><rect x="${x - 4}" y="${FLOOR - 100}" width="74" height="12" rx="4" fill="#2F6F61" ${O}/>`
-  const tubes = (a, b, step) => { let s = ''; for (let x = a; x < b; x += step) s += `<rect x="${x}" y="${EAVE_B + 4}" width="120" height="10" rx="5" fill="#F4F8F4" stroke="${INK}" stroke-width="2"/>`; return s }
-  const terrazzo = (a, b, R, base) => {
-    let s = `<rect x="${a}" y="${FLOOR}" width="${b - a}" height="440" fill="${base}"/>`
-    const cols = [TERRA, LAV, INK, '#FFFFFF', MINT, '#F2C94C'], dots = cols.map(() => [])
-    for (let i = 0; i < (b - a) * .5; i++) { const k = R() * cols.length | 0, x = a + R() * (b - a), y = FLOOR + 14 + Math.pow(R(), .8) * 420, r = 1.4 + R() * R() * 4.5; dots[k].push(`M${f1(x)} ${f1(y)}m-${f1(r)} 0a${f1(r)} ${f1(r * .8)} 0 1 0 ${f1(2 * r)} 0a${f1(r)} ${f1(r * .8)} 0 1 0 -${f1(2 * r)} 0`) }
-    cols.forEach((c, k) => { s += `<path d="${dots[k].join('')}" fill="${c}" fill-opacity="${c === INK ? .22 : .55}"/>` })
-    for (let x = a - (a % 240); x < b; x += 240) s += `<path d="M${x} ${FLOOR}L${x - 260} 1340" stroke="${INK}" stroke-opacity=".08" stroke-width="2"/>`
-    s += `<path d="M${a} ${FLOOR + 120}H${b}M${a} ${FLOOR + 300}H${b}" stroke="${INK}" stroke-opacity=".07" stroke-width="2"/>`
-    return s + `<rect x="${a}" y="${FLOOR}" width="${b - a}" height="10" fill="${INK}" fill-opacity=".85"/><rect x="${a}" y="${FLOOR + 10}" width="${b - a}" height="34" fill="${INK}" fill-opacity=".08"/>`
-  }
-  const eave = (a, b, col = '#DCCFB6', trim = TERRA) => `<rect x="${a}" y="${EAVE}" width="${b - a}" height="${EAVE_B - EAVE}" fill="${col}" ${O}/><rect x="${a}" y="${EAVE}" width="${b - a}" height="12" fill="${trim}" ${O}/><rect x="${a}" y="${EAVE_B + 1.5}" width="${b - a}" height="18" fill="${INK}" fill-opacity=".14"/>`
-  const wall = (a, b, top, dado, base = '#F3DC98', dcol = '#7BC4A8') => `<rect x="${a}" y="${top}" width="${b - a}" height="${FLOOR - top}" fill="${base}"/><rect x="${a}" y="${dado}" width="${b - a}" height="${FLOOR - dado}" fill="${dcol}"/><path d="M${a} ${dado}H${b}" stroke="${INK}" stroke-width="3"/>`
-
-  /* canteen stall: signboard with a pictogram, glass display, steel counter */
-  const PICT = [
-    (x, y) => `<path d="M${x - 34} ${y}h68a34 30 0 0 1 -68 0z" fill="#fff" ${O}/><path d="M${x - 14} ${y - 6}q14 -26 28 0" stroke="${INK}" stroke-width="3" fill="none"/>`,                         /* a bowl */
-    (x, y) => `<path d="M${x - 18} ${y - 28}h36l-5 52h-26z" fill="#9B6B47" ${O}/><path d="M${x + 4} ${y - 28}l10 -20" stroke="${MINT}" stroke-width="5" stroke-linecap="round"/>`,                         /* an iced drink */
-    (x, y) => `<ellipse cx="${x}" cy="${y + 6}" rx="38" ry="12" fill="#fff" ${O}/><path d="M${x - 24} ${y}q10 -26 24 -6q12 -24 24 4" stroke="${INK}" stroke-width="3" fill="none"/>`,              /* a plate of noodles */
-    (x, y) => `<circle cx="${x}" cy="${y - 2}" r="24" fill="#F2C94C" ${O}/><path d="M${x - 9} ${y - 2}h18M${x} ${y - 11}v18" stroke="${INK}" stroke-width="3"/>`,                                         /* a bun */
-  ]
-  const stall = (x, w, k) => {
-    const col = [TERRA, MINT, LAV, '#F2C94C', '#5FB7C0'][k % 5]
-    let s = `<rect x="${x}" y="470" width="${w}" height="86" rx="8" fill="${col}" ${O}/>${PICT[k % 4](x + 70, 520)}`
-    s += `<rect x="${x + 130}" y="500" width="${w * .45}" height="12" rx="6" fill="#fff" fill-opacity=".75"/><rect x="${x + 130}" y="522" width="${w * .3}" height="10" rx="5" fill="#fff" fill-opacity=".5"/>`
-    s += `<rect x="${x}" y="574" width="${w}" height="160" fill="#4B4470" ${O}/><rect x="${x + 16}" y="600" width="${w - 32}" height="100" rx="6" fill="#BFE3EC" fill-opacity=".5" stroke="${INK}" stroke-width="2"/>`
-    s += `<rect x="${x - 6}" y="734" width="${w + 12}" height="${FLOOR - 734}" fill="#B9C4CC" ${O}/><path d="M${x} 760h${w}" stroke="#fff" stroke-opacity=".7" stroke-width="5"/>`
-    return s
-  }
-  const table = x => `<rect x="${x - 90}" y="808" width="180" height="16" rx="8" fill="#E8EEF2" ${O}/><rect x="${x - 8}" y="824" width="16" height="${FLOOR - 824}" fill="#9AA6B2" ${O}/>
-    <rect x="${x - 150}" y="850" width="56" height="12" rx="6" fill="#E8EEF2" ${O}/><rect x="${x - 128}" y="862" width="12" height="${FLOOR - 862}" fill="#9AA6B2"/>
-    <rect x="${x + 94}" y="850" width="56" height="12" rx="6" fill="#E8EEF2" ${O}/><rect x="${x + 116}" y="862" width="12" height="${FLOOR - 862}" fill="#9AA6B2"/>`
-  const cups = (x, n) => { let s = ''; for (let i = 0; i < n; i++) { const cx = x + i * 40; s += `<path d="M${cx} 700h28l-4 34h-20z" fill="${i % 3 === 2 ? '#E9C79B' : '#8C5A3A'}" fill-opacity=".9" ${O}/><path d="M${cx + 16} 700l6 -18" stroke="${i % 2 ? MINT : TERRA}" stroke-width="4" stroke-linecap="round"/>` } return s }
-
-  P.scene({
-    width: W, lift: .05, entry: 520, printT: 14,
-    sky: p => { const [a, b, c] = ramp(SKY, p); return `linear-gradient(180deg,${a} 0%,${b} 36%,${c} 62%,${c} 100%)` },
-    skyTop: p => { const [a, b] = ramp(SKY, p); return `${a} ${a} ${b}` },
-    planes: [
-      { /* sky furniture: the sun sinking across the afternoon, a few stars at dusk */
-        depth: 0,
-        live: c => {
-          const R = rng(5), st = []
-          for (let i = 0; i < 46; i++) st.push(`<circle cx="${f1(R() * 1920)}" cy="${f1(Math.pow(R(), 1.3) * 340)}" r="${(.8 + R() * 1.4).toFixed(2)}"${i < 8 ? ` class="tw" data-k="${(R() * 6).toFixed(2)}"` : ''}/>`)
-          return `<defs><radialGradient id="${c.uid}g"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".9"/><stop offset=".2" stop-color="#FFE6A8" stop-opacity=".4"/><stop offset="1" stop-color="#FFD27A" stop-opacity="0"/></radialGradient></defs>
-            <g class="stars" fill="#fff" opacity="0">${st.join('')}</g><g class="sun"><circle r="340" fill="url(#${c.uid}g)"/><circle class="disc" r="46" fill="#FFF3CF"/></g>`
-        },
-        tick(node, t, still, cam, p) {
-          const S = node.__s || (node.__s = { sun: node.querySelector('.sun'), disc: node.querySelector('.disc'), stars: node.querySelector('.stars'), tw: [...node.querySelectorAll('.tw')], p: -1 })
-          if (S.p !== p) {
-            S.p = p
-            const sx = 1500 + 250 * p, sy = 90 + 520 * Math.pow(p, 1.3)   /* high and white at 3:30, low and gold by dusk */
-            S.sun.setAttribute('transform', `translate(${f1(sx)} ${f1(sy)}) scale(${f1(1 + .5 * p)})`)
-            S.disc.setAttribute('fill', mix('#FFF6DA', '#FFC46A', clamp(p * 1.4)))
-            S.disc.setAttribute('opacity', f1(1 - clamp((p - .8) / .2)))
-            S.stars.setAttribute('opacity', f1(clamp((p - .82) / .14) * .85))
-          }
-          if (p > .82) for (const s of S.tw) s.setAttribute('opacity', (.3 + .7 * Math.abs(Math.sin(t * 1.1 + +s.dataset.k))).toFixed(2))
-        },
-      },
-      { /* humid cumulus, slow on the one clock */
-        depth: .06,
-        live: c => {
-          const R = rng(23), cl = []
-          for (let i = 0; i < 12; i++) {
-            const x = -c.m + R() * (c.w + 2 * c.m), y = 150 + R() * 200, s = .7 + R() * .9, puffs = []
-            for (let j = 0; j < 6; j++) puffs.push(`<ellipse cx="${f1((j - 2.5) * 50 * s)}" cy="${f1(-Math.sin(j / 5 * Math.PI) * 40 * s)}" rx="${f1((58 + R() * 40) * s)}" ry="${f1((34 + R() * 20) * s)}"/>`)
-            cl.push(`<g data-x="${f1(x)}" data-y="${f1(y)}" data-v="${(2 + R() * 4).toFixed(2)}" opacity="${(.18 + R() * .16).toFixed(2)}">${puffs.join('')}</g>`)
-          }
-          return `<defs><radialGradient id="${c.uid}c"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><g fill="url(#${c.uid}c)">${cl.join('')}</g>`
-        },
-        tick(node, t) {
-          const L = node.__c || (node.__c = [...node.querySelectorAll('g[data-x]')].map(g => ({ g, x: +g.dataset.x, y: +g.dataset.y, v: +g.dataset.v })))
-          const span = node.viewBox.baseVal.width, x0 = node.viewBox.baseVal.x
-          for (const k of L) k.g.setAttribute('transform', `translate(${f1(x0 + ((k.x - x0 + t * k.v) % span + span) % span)} ${k.y})`)
-        },
-      },
-      { /* HDB blocks beyond the school: slab blocks with corridor stripes, service cores and rooftop tanks, in haze */
-        depth: .12,
-        draw: c => {
-          const R = c.rand, blocks = [], lines = []
-          for (let x = -c.m; x < c.w + c.m; x += 150 + R() * 140) {
-            const w = 170 + R() * 160, h = 230 + R() * 190, top = 690 - h
-            blocks.push(`M${f1(x)} 720V${f1(top)}h${f1(w)}V720Z M${f1(x + w * .42)} ${f1(top)}v-26h${f1(w * .16)}v26Z`)
-            for (let y = top + 18; y < 700; y += 22) lines.push(`M${f1(x + 8)} ${f1(y)}h${f1(w - 16)}`)
-          }
-          return `<path d="${blocks.join('')}" fill="${INK}" fill-opacity=".13"/><path d="${lines.join('')}" stroke="#fff" stroke-opacity=".16" stroke-width="5"/>`
-        },
-      },
-      { /* the MRT viaduct far away, and a train crossing every 34 s */
-        depth: .2,
-        draw: c => {
-          let piers = ''
-          for (let x = -c.m; x < c.w + c.m; x += 180) piers += `M${x} 640h14v100h-14Z`
-          return `<path d="${piers}" fill="${INK}" fill-opacity=".16"/><rect x="${-c.m}" y="624" width="${c.w + 2 * c.m}" height="18" fill="${INK}" fill-opacity=".2"/>`
-        },
-        live: () => {
-          let cars = ''
-          for (let k = 0; k < 4; k++) cars += `<rect x="${k * 128}" y="0" width="122" height="30" rx="${k === 0 || k === 3 ? 12 : 4}" fill="#F4F6F8" fill-opacity=".72"/><rect x="${k * 128 + 10}" y="7" width="102" height="9" rx="3" fill="${INK}" fill-opacity=".28"/><rect x="${k * 128}" y="20" width="122" height="4" fill="${TERRA}" fill-opacity=".55"/>`
-          return `<g class="mrt" transform="translate(-9999 594)">${cars}</g>`
-        },
-        tick(node, t, still) {
-          const g = node.__g || (node.__g = node.querySelector('.mrt'))
-          const q = ((still ? 14 : t) - 5) % 34 / 20
-          g.setAttribute('transform', q >= 0 && q <= 1 ? `translate(${f1(600 + q * 3800)} 594)` : 'translate(-9999 594)')
-        },
-      },
-      { /* the school field: grass, a fence, two rain trees, students in pairs crossing, leaves falling */
-        depth: .45,
-        draw: c => {
-          const R = c.rand
-          const tree = (x, s) => {
-            let cano = ''
-            for (let i = 0; i < 16; i++) { const a = (i / 15 - .5) * Math.PI * .95, rx = (90 + R() * 60) * s; cano += `<ellipse cx="${f1(x + Math.sin(a) * 300 * s)}" cy="${f1(560 * 1 - (Math.cos(a) * 120 + 40 + R() * 40) * s)}" rx="${f1(rx)}" ry="${f1(rx * .55)}"/>` }
-            return `<path d="M${x - 16 * s} 770C${x - 10 * s} 680 ${x - 30 * s} 620 ${x - 120 * s} 560M${x} 770C${x + 6 * s} 660 ${x + 10 * s} 610 ${x + 140 * s} 548M${x - 6 * s} 700C${x} 620 ${x - 6 * s} 590 ${x + 10 * s} 520" stroke="#5B4A3E" stroke-width="${f1(26 * s)}" stroke-linecap="round" fill="none"/>
-              <g fill="#5E9C5A">${cano}</g><g fill="#7DB56C" fill-opacity=".7">${cano.replace(/cy="([\d.]+)"/g, (m, y) => `cy="${f1(+y - 14 * s)}"`).replace(/rx="([\d.]+)" ry="([\d.]+)"/g, (m, a, b) => `rx="${f1(a * .7)}" ry="${f1(b * .6)}"`)}</g>`
-          }
-          let fence = ''
-          for (let x = -c.m; x < c.w + c.m; x += 34) fence += `M${x} 712v44`
-          return `<rect x="${-c.m}" y="740" width="${c.w + 2 * c.m}" height="600" fill="#8DC27A"/><rect x="${-c.m}" y="740" width="${c.w + 2 * c.m}" height="14" fill="#6FA866"/>
-            <path d="M${-c.m} 800H${c.w + c.m}" stroke="#E8DDB8" stroke-width="18" stroke-opacity=".75"/>
-            <path d="${fence}M${-c.m} 716H${c.w + c.m}" stroke="${INK}" stroke-opacity=".3" stroke-width="3"/>
-            ${tree(2850, .8)}${tree(4400, 1.15)}`
-        },
-        live: () => {
-          /* students in pairs: two small figures side by side, school-white shirts, bags */
-          const kid = (dx, h, col, bag) => `<g transform="translate(${dx} 0)"><circle cx="0" cy="${-h + 9}" r="9" fill="#3B2E2A"/><rect x="-10" y="${-h + 18}" width="20" height="${h * .42}" rx="6" fill="#F7F7F2" stroke="${INK}" stroke-width="1.5"/><rect x="-10" y="${-h + 18 + h * .42}" width="20" height="${h * .22}" rx="3" fill="${col}"/><g class="legs"><rect class="l1" x="-8" y="${-h * .28}" width="6" height="${h * .28}" rx="3" fill="#3B2E2A"/><rect class="l2" x="2" y="${-h * .28}" width="6" height="${h * .28}" rx="3" fill="#3B2E2A"/></g><rect x="${bag ? -17 : 8}" y="${-h + 22}" width="10" height="20" rx="4" fill="${bag ? TERRA : LAV}"/></g>`
-          let s = ''
-          const pairs = [[2300, 26, 1], [3100, 22, -1], [3900, 30, 1], [4700, 24, -1]]
-          pairs.forEach(([x, v, d], i) => { s += `<g class="pair" data-x="${x}" data-v="${v * d}" data-k="${i}">${kid(0, 66, '#2D4E86', 1)}${kid(26, 60, '#2D4E86', 0)}</g>` })
-          /* falling rain-tree leaves */
-          for (let i = 0; i < 7; i++) s += `<ellipse class="leaf" data-k="${i}" rx="7" ry="3.5" fill="${i % 3 ? '#9DBE62' : '#D9B85A'}"/>`
-          return s
-        },
-        tick(node, t, still) {
-          const S = node.__s || (node.__s = { pairs: [...node.querySelectorAll('.pair')], leaves: [...node.querySelectorAll('.leaf')] })
-          for (const g of S.pairs) {
-            const v = +g.dataset.v, x = 2300 + (((+g.dataset.x - 2300 + t * v) % 2900) + 2900) % 2900
-            g.setAttribute('transform', `translate(${f1(x)} 806) scale(${v < 0 ? -1 : 1} 1)`)
-            const sw = still ? 0 : Math.sin(t * 7 + +g.dataset.k) * 4
-            for (const l of g.querySelectorAll('.l1')) l.setAttribute('transform', `translate(0 0) skewX(${f1(sw * 3)})`)
-            for (const l of g.querySelectorAll('.l2')) l.setAttribute('transform', `skewX(${f1(-sw * 3)})`)
-          }
-          for (const l of S.leaves) {   /* leaves drift down from the big rain tree, swaying, one at a time */
-            const k = +l.dataset.k, f = (((still ? 14 : t) * .11 + k / S.leaves.length) % 1)
-            const x = 4400 - 260 + k * 85 + Math.sin(f * 9 + k) * 30 + f * 60, y = 520 + f * 260
-            l.setAttribute('transform', `translate(${f1(x)} ${f1(y)}) rotate(${f1(Math.sin(f * 12 + k) * 50)})`)
-            l.setAttribute('opacity', f1(Math.min(1, f * 6) * (1 - Math.pow(f, 6))))
-          }
-        },
-      },
-      { /* the school itself, at depth 1 */
-        depth: 1,
-        draw: c => {
-          const R = c.rand
-          let s = ''
-          /* corridor: butter wall, mint dado, terracotta trim, doors with name plates, louvres, notice boards, columns */
-          s += wall(CORR[0], CORR[1], EAVE_B, 770)
-          s += eave(CORR[0], CORR[1])
-          s += tubes(CORR[0] + 140, CORR[1] - 100, 400)
-          for (const x of [120, 1480, 2240, 3080, 4060]) s += louvre(x, 520)
-          for (const x of [1260, 3420]) s += door(x)
-          s += door(2000, 200, 370, '#7B6CB8')
-          s += board(2600, 506, 300, 190, R) + board(4400, 506, 360, 190, R)
-          s += clock(1170, 520, 3, 30) + cooler(3700) + bin(560) + bin(4300)
-          for (let x = -100; x < CORR[1] - 40; x += 820) s += column(x)
-          s += `<rect x="${CORR[1] - 60}" y="${EAVE}" width="60" height="${FLOOR - EAVE}" fill="#E4D6B8" ${O}/>`
-          s += terrazzo(CORR[0], CORR[1], R, '#D8C7AE')
-          /* covered walkway: open sides, slim posts, a blue-grey canopy, a concrete path with a drain */
-          s += `<path d="M${WALK[0]} ${EAVE + 12}H${WALK[1]}V${EAVE + 40}H${WALK[0]}Z" fill="#6E7FA3" ${O}/><path d="M${WALK[0]} ${EAVE + 40}H${WALK[1]}" stroke="#fff" stroke-opacity=".3" stroke-width="4" transform="translate(0 -8)"/>`
-          for (let x = WALK[0] + 120; x < WALK[1] - 40; x += 560) s += `<rect x="${x}" y="${EAVE + 40}" width="18" height="${FLOOR - EAVE - 40}" fill="#6E7FA3" ${O}/>`
-          s += `<rect x="${WALK[0]}" y="${FLOOR}" width="${WALK[1] - WALK[0]}" height="440" fill="#CBBFAA"/>`
-          for (let x = WALK[0]; x < WALK[1]; x += 220) s += `<path d="M${x} ${FLOOR}L${x - 240} 1340" stroke="${INK}" stroke-opacity=".1" stroke-width="2"/>`
-          s += `<rect x="${WALK[0]}" y="${FLOOR - 4}" width="${WALK[1] - WALK[0]}" height="14" fill="#8F8676" ${O}/>`
-          /* student-services wing: lavender wall, plain on purpose (slide 7 hangs its own doors here) */
-          s += wall(WING[0], WING[1], EAVE_B, 790, '#D9D6F2', '#9C95D6')
-          s += eave(WING[0], WING[1], '#D3C8B4', LAV)
-          s += tubes(WING[0] + 160, WING[1] - 100, 460)
-          s += `<rect x="${WING[0]}" y="${EAVE}" width="50" height="${FLOOR - EAVE}" fill="#E4D6B8" ${O}/>`
-          s += terrazzo(WING[0], WING[1], R, '#D3C6B4')
-          /* canteen: stalls with signboards, steel counters, round tables, the drinks stall with iced Milo cups */
-          s += wall(CANT[0], CANT[1], EAVE_B, 900, '#F1CFA0', '#E9B98A')
-          s += eave(CANT[0], CANT[1], '#CDBB9C', TERRA)
-          let k = 0
-          for (let x = CANT[0] + 80; x < CANT[1] - 400; x += 470) s += stall(x, 420, k++)
-          s += cups(13030, 6) + clock(12980, 500, 5, 45)
-          for (let x = CANT[0] + 40; x < CANT[1]; x += 940) s += column(x, EAVE_B, FLOOR, '#E7D5B5')
-          for (const x of [10900, 11800, 12700, 13600]) s += table(x)
-          s += terrazzo(CANT[0], CANT[1], R, '#CDBDA6')
-          s += `<rect x="${CANT[0]}" y="${EAVE}" width="40" height="${FLOOR - EAVE}" fill="#E4D6B8" ${O}/>`
-          return s
-        },
-        live: () => {
-          /* ceiling fans under the corridor and canteen eaves, seen from the side: a rod, a hub, three blades in perspective */
-          const fan = (x, k) => `<g transform="translate(${x} ${EAVE_B})"><rect x="-3" y="0" width="6" height="40" fill="${INK}"/><g transform="translate(0 44) scale(1 .2)"><g class="blades" data-k="${k}">${[0, 120, 240].map(a => `<path transform="rotate(${a})" d="M0 -8C40 -14 100 -12 118 0C100 12 40 14 0 8Z" fill="#E9E4DA" stroke="${INK}" stroke-width="10"/>`).join('')}</g></g><ellipse cx="0" cy="46" rx="16" ry="10" fill="#C9CED6" stroke="${INK}" stroke-width="3"/></g>`
-          let s = ''
-          ;[[500, 0], [1720, 1], [2900, 2], [4180, 3], [8900, 4], [9800, 5], [11300, 6], [12250, 7], [13200, 8]].forEach(([x, k]) => { s += fan(x, k) })
-          /* two mynahs: one on the walkway, one under a canteen table */
-          const mynah = (x, k) => `<g class="mynah" data-x="${x}" data-k="${k}"><g class="mb"><ellipse cx="0" cy="-18" rx="20" ry="14" fill="#3A2F2C"/><circle cx="16" cy="-32" r="10" fill="#2A2220"/><path d="M24 -33l12 3 -12 4z" fill="#F2C94C"/><circle cx="18" cy="-34" r="3.6" fill="#F2C94C"/><path d="M-6 -24q-10 6 -2 12" stroke="#fff" stroke-width="4" fill="none"/><path d="M-18 -20l-14 6 14 2z" fill="#2A2220"/><path d="M-2 -5v8M6 -5v8" stroke="#F2C94C" stroke-width="3"/></g></g>`
-          s += mynah(6260, 0) + mynah(11620, 1)
-          return s
-        },
-        tick(node, t, still) {
-          const S = node.__s || (node.__s = { fans: [...node.querySelectorAll('.blades')], birds: [...node.querySelectorAll('.mynah')] })
-          for (const b of S.fans) { const k = +b.dataset.k, v = k === 2 ? 140 : 300 + k * 13; b.setAttribute('transform', `rotate(${f1((t * v + k * 40) % 360)})`) }   /* one fan always turns slower */
-          for (const g of S.birds) {   /* hop, hop, peck, rest: a 6 s rhythm, each bird out of step */
-            const k = +g.dataset.k, T = ((still ? 3.2 : t) + k * 2.7) % 6, x0 = +g.dataset.x
-            let dx = 0, dy = 0, rot = 0
-            if (T < .3) { dx = T / .3 * 22; dy = -Math.sin(T / .3 * Math.PI) * 16 }
-            else if (T < .6) { dx = 22 + (T - .3) / .3 * 22; dy = -Math.sin((T - .3) / .3 * Math.PI) * 16 }
-            else { dx = 44; if (T > 1.4 && T < 1.8) rot = Math.sin((T - 1.4) / .4 * Math.PI) * 26 }
-            const cyc = Math.floor((((still ? 3.2 : t) + k * 2.7) / 6)) % 4, dir = cyc < 2 ? 1 : -1, base = cyc < 2 ? cyc * 44 : (4 - cyc) * 44
-            g.setAttribute('transform', `translate(${f1(x0 + base + dir * dx)} ${f1(FLOOR + 4 + dy)}) scale(${dir} 1)`)
-            g.firstChild.setAttribute('transform', `rotate(${f1(rot)} 14 -20)`)
-          }
-        },
-      },
-      { /* the hour's light on the buildings: multiplied below the headline zone, so the sky keeps its own colour */
-        depth: 0,
-        live: () => `<rect class="tint" x="-480" y="380" width="2880" height="980" style="mix-blend-mode:multiply"/>`,
-        tick(node, t, still, cam, p) {
-          if (node.__p === p) return
-          node.__p = p
-          const r = node.__r || (node.__r = node.querySelector('.tint')), [col, a] = tintAt(p)
-          r.setAttribute('fill', col); r.setAttribute('fill-opacity', f1(a))
-        },
-      },
-    ],
-  })
-})()
-;
-</script>
-<script>
-/* lib/sengkang.js */
-;/* Sengkang at 1:14 am · one long painted HDB panorama for Pack.pan (lib/10-pan.js).
-   The camera walks along one estate while the hour moves on: 1:14 am blue-teal night (slides 0–3) → kai's window warms
-   at the call (4–5) → a grey, quiet stop for the crisis slide (6) → pre-dawn violet (7–9) → 6:45 am apricot-pink (10–12).
-   Every layer takes its colour from the hour at the place the camera stands, so far blocks sit in the same haze as
-   the sky behind them. Slides join with V2.stop('sN') (stop k = k × STOP px).
-   Planes, back to front:
-     .00 sky        stars, the moon going down, the sun coming up, a plane's blink on the Changi approach
-     .08 clouds     long low streaks lit from below by the estate
-     .20 far        point blocks of the next estate, red aviation lights on the tallest roofs
-     .27 kai        one tall point block; one window on floor 22 is kai's (phone-blue at 1:14, lamp-warm at 1:17)
-     .62 slabs      HDB slab blocks: corridor lights on every floor, void decks, block numbers, a moth, the cat
-     .80 viaduct    the LRT viaduct; the last train glides through every ~24 s
-     1.0 street     rain trees lit from below, LED lamps, a covered linkway, the playground see-saw
-     1.3 hedge      a low hedge that sweeps past fastest
-   Slide 6 (crisis): no train, no moth, no plane, no flicker; the cat sleeps. */
-;(() => {
-  const VW = 1920, STOP = 820, NS = 13
-  const W = STOP * (NS - 1) + VW, TRAVEL = W - VW
-  const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x
-  const sstep = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t) }
-  const rng = a => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 }
-  const f1 = v => (+v).toFixed(1)
-  const hx = s => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16))
-  const toHex = c => '#' + c.map(v => Math.round(clamp(v, 0, 255)).toString(16).padStart(2, '0')).join('')
-  const mix = (a, b, t) => { const A = hx(a), B = hx(b); return toHex(A.map((v, i) => v + (B[i] - v) * t)) }
-
-  /* the hour, keyed by journey progress p (stop k sits at p = k / 12)
-       p     sky top    sky mid    horizon    land (nearest silhouette) */
-  const J = [
-    [0.00, '#081F2E', '#0E3B50', '#2A6C78', '#05131C'],
-    [0.30, '#0A2233', '#114258', '#2E737D', '#061620'],
-    [0.42, '#0D2535', '#17475B', '#4C7A7A', '#071922'],
-    [0.50, '#1B252C', '#2D3A41', '#4E5C61', '#10171B'],
-    [0.58, '#2D2763', '#4B3A7E', '#80598F', '#15122E'],
-    [0.75, '#41348A', '#7A5498', '#C57F98', '#1E1838'],
-    [0.86, '#7A68B2', '#D8909F', '#FFBC93', '#4A3456'],
-    [1.00, '#A48ACB', '#F0A0A4', '#FFCA97', '#5E4160'],
-  ]
-  const hour = p => {
-    let i = 0
-    while (i < J.length - 2 && p > J[i + 1][0]) i++
-    const a = J[i], b = J[i + 1], t = clamp((p - a[0]) / (b[0] - a[0]))
-    return { top: mix(a[1], b[1], t), mid: mix(a[2], b[2], t), hor: mix(a[3], b[3], t), land: mix(a[4], b[4], t) }
-  }
-  /* the hour at a plane x (the place a slide's camera centres on that x) */
-  const pAt = (x, d) => clamp((x - VW / 2) / (d * TRAVEL))
-  const tone = (x, d, haze, lift = 0) => { const h = hour(pAt(x, d)); return mix(mix(h.land, h.hor, haze), h.mid, lift) }
-  const isNight = p => p < .84
-  const corridorOn = p => 1 - sstep(.86, .93, p)
-
-  /* soft glows painted once into the plane pictures */
-  const DEFS = `<linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3D6" stop-opacity=".12"/><stop offset="1" stop-color="#FFF3D6" stop-opacity="0"/></linearGradient><filter id="g6" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
-    <filter id="g14" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="14"/></filter>
-    <filter id="g30" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="30"/></filter>
-    <filter id="pt" x="-3%" y="-6%" width="106%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045 .06" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter>`
-
-  /* ---------- the slab blocks (.62): one deterministic layout shared by draw and live ---------- */
-  const D_SLAB = .62, G_SLAB = 905, FH = 19
-  const slabs = (() => {
-    const R = rng(263), out = []
-    const wS = Math.round(VW + TRAVEL * D_SLAB)
-    let x = -380
-    while (x < wS + 480) {
-      const w = 420 + R() * 520, floors = 9 + Math.floor(R() * 5), gap = 70 + R() * 190
-      out.push({ x, w, floors, num: `${261 + out.length}${'ABCD'[Math.floor(R() * 4)]}`, seed: Math.floor(R() * 1e6) })
-      x += w + gap
-    }
-    return out
-  })()
-  const slabTop = b => G_SLAB - 34 - b.floors * FH
-
-  /* ---------- kai's point block (.27) ---------- */
-  const D_KAI = .27, KAI = { x: 1240, w: 250, top: 318, floors: 30, cols: 6 }
-  KAI.fh = (G_SLAB - 40 - KAI.top) / KAI.floors
-  const kaiWin = (f, c) => ({ x: KAI.x + 22 + c * ((KAI.w - 44) / KAI.cols) + 4, y: KAI.top + 14 + f * KAI.fh + 4, w: (KAI.w - 44) / KAI.cols - 12, h: KAI.fh - 8 })
-  const KAI_WIN = { f: 8, c: 3 }   /* floor 22 from the ground, fourth window: kai's */
-  const REVEAL = [[24, 1], [5, 4], [17, 0], [11, 5], [20, 2], [2, 2], [14, 4], [26, 3], [9, 1], [22, 5], [6, 0], [18, 3], [12, 2]]
-
-  /* ---------- the street (1.0) ---------- */
-  const D_ST = 1, G_ST = 932
-  const SEESAW_X = 5060
-
-  const towers = c => { const R = rng(7), out = []; for (let x = -c.m; x < c.w + c.m;) { const w = 60 + R() * 70, h = 170 + R() * 230; out.push({ x, w, h }); x += w + 20 + R() * 120 } return out }
-
-  function sky() { return p => { const h = hour(p); return `linear-gradient(180deg,${h.top} 0%,${h.mid} 46%,${h.hor} 80%,${h.hor} 100%)` } }
-
-  const planes = [
-    { /* sky furniture: stars, moon, sun, a plane on the approach */
-      depth: 0,
-      live: c => {
-        const R = rng(41), st = []
-        for (let i = 0; i < 150; i++) { const x = R() * 1920, y = Math.pow(R(), 1.5) * 560, r = .6 + R() * R() * 1.7; st.push(`<circle cx="${f1(x)}" cy="${f1(y)}" r="${r.toFixed(2)}"${i < 18 ? ` class="tw" data-k="${(R() * 6.3).toFixed(2)}"` : ''}/>`) }
-        return `<defs><radialGradient id="${c.uid}m"><stop offset="0" stop-color="#E8F6FF" stop-opacity=".5"/><stop offset=".25" stop-color="#BFE3F0" stop-opacity=".16"/><stop offset="1" stop-color="#BFE3F0" stop-opacity="0"/></radialGradient>
-          <radialGradient id="${c.uid}s"><stop offset="0" stop-color="#FFF3D6" stop-opacity=".95"/><stop offset=".2" stop-color="#FFD39A" stop-opacity=".5"/><stop offset="1" stop-color="#FFB38A" stop-opacity="0"/></radialGradient></defs>
-          <g class="stars" fill="#F2FBFF">${st.join('')}</g>
-          <mask id="${c.uid}k"><rect x="-40" y="-40" width="80" height="80" fill="#fff"/><circle cx="11" cy="-7" r="23" fill="#000"/></mask>
-          <g class="moon"><circle r="150" fill="url(#${c.uid}m)"/><circle r="26" fill="#F4FAF6" mask="url(#${c.uid}k)"/><circle class="bite" r="0"/></g>
-          <g class="sun" opacity="0"><circle r="420" fill="url(#${c.uid}s)"/><circle r="46" fill="#FFE9C2"/></g>
-          <g class="jet" opacity="0"><circle r="2.2" fill="#fff"/><circle class="bl" cx="-7" r="2.4" fill="#FF5A5A"/></g>`
-      },
-      tick(node, t, still, cam, p, v) {
-        const S = node.__s || (node.__s = { stars: node.querySelector('.stars'), tw: [...node.querySelectorAll('.tw')], moon: node.querySelector('.moon'), bite: node.querySelector('.bite'), sun: node.querySelector('.sun'), jet: node.querySelector('.jet'), bl: node.querySelector('.bl'), p: -1 })
-        const quiet = v?.el?.id === 's6'
-        if (S.p !== p) {
-          S.p = p
-          S.stars.setAttribute('opacity', (1 - sstep(.6, .84, p)).toFixed(3))
-          const m = sstep(0, .7, p)   /* the moon goes down to the right through the night */
-          S.moon.setAttribute('transform', `translate(${f1(1610 + 200 * m)} ${f1(64 + 470 * m * m)})`)
-          S.moon.setAttribute('opacity', (1 - sstep(.55, .72, p)).toFixed(3))
-                    const s = sstep(.78, 1, p)   /* the sun comes up behind the blocks on the right */
-          S.sun.setAttribute('transform', `translate(${f1(1420 + 120 * s)} ${f1(900 - 300 * s)})`)
-          S.sun.setAttribute('opacity', s.toFixed(3))
-        }
-        if (p < .84) for (const s of S.tw) s.setAttribute('opacity', (.3 + .7 * Math.abs(Math.sin((still ? 3 : t) * .9 + +s.dataset.k))).toFixed(2))
-        /* a plane on the approach, high and slow, once every 47 s, blinking */
-        const j = still || quiet ? -1 : (t % 47) / 30
-        if (j >= 0 && j < 1) {
-          S.jet.setAttribute('transform', `translate(${f1(2000 - 2200 * j)} ${f1(150 - 50 * j)})`)
-          S.jet.setAttribute('opacity', (sstep(0, .06, j) * (1 - sstep(.94, 1, j)) * (1 - sstep(.7, .86, p))).toFixed(2))
-          S.bl.setAttribute('opacity', (t * 1.1 % 1) < .18 ? 1 : .05)
-        } else S.jet.setAttribute('opacity', 0)
-      },
-    },
-    { /* low clouds lit from below by the estate */
-      depth: .08,
-      live: c => {
-        const R = rng(17), cl = []
-        for (let i = 0; i < 11; i++) {
-          const x = -c.m + R() * (c.w + 2 * c.m), y = 200 + R() * 240, s = .7 + R() * 1.1, puffs = []
-          for (let j = 0; j < 6; j++) puffs.push(`<ellipse cx="${f1((j - 2.5) * 70 * s + (R() - .5) * 30)}" cy="${f1(-Math.sin(j / 5 * Math.PI) * 14 * s + R() * 8)}" rx="${f1((90 + R() * 60) * s)}" ry="${f1((14 + R() * 10) * s)}"/>`)
-          cl.push(`<g data-x="${f1(x)}" data-y="${f1(y)}" data-v="${(2 + R() * 4).toFixed(2)}" opacity="${(.16 + R() * .16).toFixed(2)}">${puffs.join('')}</g>`)
-        }
-        return `<defs><radialGradient id="${c.uid}c"><stop class="c0" offset="0" stop-color="#9FD0D6" stop-opacity=".9"/><stop class="c1" offset=".6" stop-color="#9FD0D6" stop-opacity=".45"/><stop class="c2" offset="1" stop-color="#9FD0D6" stop-opacity="0"/></radialGradient></defs><g fill="url(#${c.uid}c)">${cl.join('')}</g>`
-      },
-      tick(node, t, still, cam, p) {
-        const L = node.__c || (node.__c = { g: [...node.querySelectorAll('g[data-x]')].map(g => ({ g, x: +g.dataset.x, y: +g.dataset.y, v: +g.dataset.v })), st: [...node.querySelectorAll('stop')], p: -1 })
-        if (L.p !== p) { L.p = p; const h = hour(p), col = mix(h.hor, '#ffffff', isNight(p) ? .25 : .55); for (const s of L.st) s.setAttribute('stop-color', col) }
-        const span = node.viewBox.baseVal.width, x0 = node.viewBox.baseVal.x
-        for (const k of L.g) k.g.setAttribute('transform', `translate(${f1(x0 + ((k.x - x0 + t * k.v) % span + span) % span)} ${k.y})`)
-      },
-    },
-    { /* the next estate: tall point blocks in haze */
-      depth: .2,
-      draw: c => {
-        const R = rng(8), out = []
-        for (const { x, w, h } of towers(c)) {
-          const y = 820 - h, col = tone(x, c.depth, .62, .05)
-          out.push(`<path d="M${f1(x)} 1340V${f1(y + 8)}h${f1(w * .3)}v-8h${f1(w * .4)}v8h${f1(w * .3)}V1340Z" fill="${col}"/>`)
-          const p = pAt(x, c.depth), lit = isNight(p) ? .06 : .14, wc = isNight(p) ? '#BFE6F2' : '#FFD8A0'
-          for (let yy = y + 16; yy < 800; yy += 9) for (let xx = x + 6; xx < x + w - 8; xx += 9) if (R() < lit) out.push(`<rect x="${f1(xx)}" y="${f1(yy)}" width="4" height="3" fill="${wc}" opacity="${(.35 + R() * .4).toFixed(2)}"/>`)
-        }
-        for (let x = -c.m; x < c.w + c.m; x += 700) { const h = hour(pAt(x + 350, c.depth)); out.push(`<ellipse cx="${f1(x + 350)}" cy="800" rx="620" ry="150" fill="${mix(h.hor, '#ffffff', .18)}" opacity=".32" filter="url(#g30)"/>`) }
-        return DEFS + out.join('')
-      },
-      live: c => towers(c).filter(o => o.h > 330).map(({ x, w, h }, k) => `<circle class="av" data-k="${k % 5}" cx="${f1(x + w / 2)}" cy="${f1(820 - h - 4)}" r="3.2" fill="#FF4A3D"/>`).join(''),   /* red aviation lights on the tallest roofs */
-      tick(node, t, still, cam, p) {
-        const L = node.__a || (node.__a = [...node.querySelectorAll('.av')])
-        const on = 1 - sstep(.86, .95, p)
-        for (const a of L) { const ph = ((still ? 1.2 : t) * .5 + +a.dataset.k * .13) % 1; a.setAttribute('opacity', (on * (ph < .5 ? .95 : .15)).toFixed(2)) }
-      },
-    },
-    { /* kai's point block */
-      depth: D_KAI,
-      draw: c => {
-        const x0 = KAI.x, w = KAI.w, top = KAI.top, base = 1340
-        const col = tone(x0 + w / 2, c.depth, .46, .04), edge = mix(col, '#ffffff', .07)
-        const R = rng(22), wins = []
-        for (let f = 0; f < KAI.floors; f++) for (let k = 0; k < KAI.cols; k++) {
-          if (f === KAI_WIN.f && k === KAI_WIN.c) continue
-          if (REVEAL.some(([a, b]) => a === f && b === k)) continue
-          const r = kaiWin(f, k), lit = R() < .035
-          wins.push(`<rect x="${f1(r.x)}" y="${f1(r.y)}" width="${f1(r.w)}" height="${f1(r.h)}" rx="1.5" fill="${lit ? '#9FCDE0' : '#000'}" opacity="${lit ? .55 : .22}"/>`)
-        }
-        return DEFS + `<path d="M${x0} ${base}V${top + 10}h${w * .2}v-26h${w * .26}v26h${w * .54}V${base}Z" fill="${col}"/>
-          <rect x="${x0}" y="${top + 10}" width="6" height="${base - top}" fill="${edge}" opacity=".5"/>
-          ${wins.join('')}`
-      },
-      live: c => {
-        const k = kaiWin(KAI_WIN.f, KAI_WIN.c)
-        const rv = REVEAL.map(([f, cc], i) => { const r = kaiWin(f, cc); return `<rect class="v2-rw" data-i="${i}" x="${f1(r.x)}" y="${f1(r.y)}" width="${f1(r.w)}" height="${f1(r.h)}" rx="1.5" fill="${i % 3 ? '#FFD48A' : '#BFE4F2'}" opacity=".85"/>` }).join('')
-        return `${rv}<g class="v2-kai"><rect class="halo" x="${f1(k.x - 22)}" y="${f1(k.y - 18)}" width="${f1(k.w + 44)}" height="${f1(k.h + 36)}" rx="18" fill="#BFE8FF" opacity=".35" filter="url(#${c.uid}b)"/><rect class="pane" x="${f1(k.x)}" y="${f1(k.y)}" width="${f1(k.w)}" height="${f1(k.h)}" rx="1.5" fill="#CFEFFF"/></g>
-          <defs><filter id="${c.uid}b" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter></defs>`
-      },
-      tick(node, t, still, cam, p) {
-        const S = node.__k || (node.__k = { halo: node.querySelector('.halo'), pane: node.querySelector('.pane'), p: -1 })
-        if (S.p === p) return
-        S.p = p
-        /* 1:14 a cold phone glow; by the call (slides 4–5) a warm lamp; it stays warm into the morning */
-        const w = sstep(.22, .36, p), col = mix('#CFEFFF', '#FFC874', w), halo = mix('#9FDCFF', '#FFB054', w)
-        S.pane.setAttribute('fill', col); S.halo.setAttribute('fill', halo)
-        S.halo.setAttribute('opacity', (.35 + .35 * w - .3 * sstep(.88, 1, p)).toFixed(2))
-      },
-    },
-    { /* HDB slab blocks with corridor lights, void decks, block numbers */
-      depth: D_SLAB,
-      draw: c => {
-        const out = []
-        for (const b of slabs) {
-          const R = rng(b.seed), cx = b.x + b.w / 2, p = pAt(cx, c.depth), h = hour(p)
-          const top = slabTop(b), col = tone(cx, c.depth, .22, .03), dark = mix(col, '#000000', .25), lit = mix(col, h.mid, .25)
-          const cor = corridorOn(p), id = `sl${b.seed}`
-          out.push(`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${lit}"/><stop offset=".7" stop-color="${col}"/><stop offset="1" stop-color="${dark}"/></linearGradient></defs>`)
-          /* roof furniture, the slab, the gable end */
-          out.push(`<rect x="${f1(b.x + b.w * .12)}" y="${f1(top - 24)}" width="${f1(b.w * .09)}" height="26" fill="${col}"/><rect x="${f1(b.x + b.w * .72)}" y="${f1(top - 18)}" width="${f1(b.w * .07)}" height="20" fill="${col}"/>`)
-          out.push(`<path d="M${f1(b.x)} ${G_SLAB}V${f1(top)}H${f1(b.x + b.w)}V${G_SLAB}Z" fill="url(#${id})"/>`)
-          out.push(`<rect x="${f1(b.x)}" y="${f1(top)}" width="${f1(b.w)}" height="5" fill="${mix(col, '#ffffff', .12)}"/>`)
-          const gw = 34
-          out.push(`<rect x="${f1(b.x + b.w - gw)}" y="${f1(top)}" width="${gw}" height="${f1(G_SLAB - top)}" fill="${dark}" opacity=".55"/>`)
-          out.push(`<text x="${f1(b.x + b.w - gw / 2)}" y="${f1(top + 30)}" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-weight="700" font-size="13" text-anchor="middle" fill="${mix(col, '#ffffff', .35)}" opacity=".8" writing-mode="tb">${b.num}</text>`)
-          /* each floor: the corridor slab line, corridor lights in a row, a few lit units */
-          for (let f = 0; f < b.floors; f++) {
-            const y = top + 8 + f * FH
-            out.push(`<rect x="${f1(b.x)}" y="${f1(y + FH - 5)}" width="${f1(b.w - gw)}" height="3" fill="${mix(col, '#ffffff', .09)}"/>`)
-            if (cor > .02) {
-              const halo = [], dots = []
-              for (let xx = b.x + 18 + R() * 20; xx < b.x + b.w - gw - 14; xx += 74 + R() * 14) {
-                if (R() < .06) continue
-                dots.push(`<rect x="${f1(xx)}" y="${f1(y + 1)}" width="9" height="2.4" rx="1"/>`)
-                halo.push(`<ellipse cx="${f1(xx + 4.5)}" cy="${f1(y + 4)}" rx="16" ry="5"/>`)
-              }
-              out.push(`<g fill="#CFF7E6" opacity="${(.06 * cor).toFixed(3)}">${halo.join('')}</g><g fill="#EFFFF6" opacity="${(.62 * cor).toFixed(3)}">${dots.join('')}</g>`)
-            }
-            const litP = isNight(p) ? (p > .45 && p < .55 ? .02 : .05) : .2
-            for (let xx = b.x + 10; xx < b.x + b.w - gw - 24; xx += 26) if (R() < litP) {
-              const warm = !isNight(p) || R() < .45
-              out.push(`<rect x="${f1(xx)}" y="${f1(y + 6)}" width="14" height="${FH - 12}" rx="1" fill="${warm ? '#FFCF86' : '#BBE3F4'}" opacity="${(.55 + R() * .3).toFixed(2)}"/>`)
-            }
-          }
-          /* the void deck: pillars, a lit ceiling, a bench, the odd bicycle */
-          const vt = G_SLAB - 34
-          out.push(`<rect x="${f1(b.x)}" y="${vt}" width="${f1(b.w)}" height="34" fill="${mix(dark, '#000000', .3)}"/>`)
-          out.push(`<rect x="${f1(b.x + 6)}" y="${vt + 2}" width="${f1(b.w - 12)}" height="30" fill="#CFF0E2" opacity="${(.1 + .12 * cor).toFixed(3)}"/>`)
-          for (let xx = b.x + 4; xx < b.x + b.w - 10; xx += 64) out.push(`<rect x="${f1(xx)}" y="${vt}" width="10" height="34" fill="${dark}"/>`)
-          out.push(`<rect x="${f1(b.x + b.w * .4)}" y="${G_SLAB - 10}" width="34" height="4" fill="${dark}"/><rect x="${f1(b.x + b.w * .4 + 3)}" y="${G_SLAB - 7}" width="3" height="7" fill="${dark}"/><rect x="${f1(b.x + b.w * .4 + 28)}" y="${G_SLAB - 7}" width="3" height="7" fill="${dark}"/>`)
-          if (R() < .5) { const bx = b.x + b.w * .62; out.push(`<g fill="none" stroke="${dark}" stroke-width="2"><circle cx="${f1(bx)}" cy="${G_SLAB - 7}" r="6"/><circle cx="${f1(bx + 20)}" cy="${G_SLAB - 7}" r="6"/><path d="M${f1(bx)} ${G_SLAB - 7}l8-9h9l3 9M${f1(bx + 8)} ${G_SLAB - 16}l-2-3"/></g>`) }
-        }
-        /* rain trees along the blocks, lit from below */
-        const R = rng(91)
-        for (let x = -c.m; x < c.w + c.m; x += 260 + R() * 420) {
-          const p = pAt(x, c.depth), col = tone(x, c.depth, .14), s = .8 + R() * .5, y = G_SLAB - 6
-          const crowns = [[0, -60, 46], [-44, -48, 34], [46, -50, 36], [-20, -84, 32], [24, -82, 34]].map(([a, bb, r]) => `<circle cx="${f1(x + a * s)}" cy="${f1(y + bb * s)}" r="${f1(r * s)}"/>`).join('')
-          out.push(`<g filter="url(#pt)"><rect x="${f1(x - 4)}" y="${f1(y - 40 * s)}" width="8" height="${f1(46 * s)}" fill="${col}"/><g fill="${col}">${crowns}</g></g>`)
-        }
-        out.push(`<rect x="${-c.m}" y="${G_SLAB}" width="${c.w + 2 * c.m}" height="${1340 - G_SLAB}" fill="${tone(c.w / 2, c.depth, .16)}"/>`)
-        return DEFS + out.join('')
-      },
-      live: c => {
-        /* the moth at one corridor light (slides 1–3), the flicker tubes, the cat on a void deck */
-        const mb = slabs.find(b => b.x + b.w > 2240) || slabs[3], my = slabTop(mb) + 8 + 3 * FH
-        const tubes = slabs.filter((_, i) => i % 3 === 1).map(b => { const y = slabTop(b) + 8 + (2 + b.seed % 6) * FH; return `<rect class="fl" data-k="${b.seed % 17}" x="${f1(b.x + b.w * .5)}" y="${f1(y + 1)}" width="9" height="2.4" rx="1" fill="#EFFFF6"/>` }).join('')
-        const cb = slabs.find(b => b.x + b.w > 1700) || slabs[2], cx = Math.max(cb.x + 40, 1640)
-        return `<g class="moth" data-x="${f1(mb.x + mb.w - 120)}" data-y="${f1(my + 2)}"><circle r="26" fill="#F4FFE8" opacity=".14"/><circle r="9" fill="#F6FFEE" opacity=".35"/><g class="m"><ellipse class="wl" cx="-2.6" rx="3" ry="2" fill="#E9E2CF"/><ellipse class="wr" cx="2.6" rx="3" ry="2" fill="#E9E2CF"/><ellipse rx="1.1" ry="2" fill="#7A6E5A"/></g></g>
-          ${tubes}
-          <g class="cat" transform="translate(${f1(cx)} ${G_SLAB})" fill="#06121A">
-            <ellipse cx="0" cy="-9" rx="13" ry="9"/><circle cx="10" cy="-20" r="7"/><path d="M5.5 -25l1.5 -7 4 5zM12 -26l3.5 -6 1.5 7z"/>
-            <path class="tail" d="M-11 -5 C-24 -4 -26 -16 -20 -24" fill="none" stroke="#06121A" stroke-width="3.2" stroke-linecap="round"/>
-            <g class="eyes" fill="#D8FF7A"><circle cx="9" cy="-21" r="1.3"/><circle cx="13.6" cy="-21" r="1.3"/></g>
-          </g>`
-      },
-      tick(node, t, still, cam, p, v) {
-        const S = node.__m || (node.__m = { moth: node.querySelector('.moth'), m: node.querySelector('.m'), wl: node.querySelector('.wl'), wr: node.querySelector('.wr'), fl: [...node.querySelectorAll('.fl')], tail: node.querySelector('.tail'), eyes: node.querySelector('.eyes') })
-        const quiet = v?.el?.id === 's6', cor = corridorOn(p)
-        const mx = +S.moth.dataset.x, my = +S.moth.dataset.y
-        S.moth.setAttribute('transform', `translate(${mx} ${my})`)
-        S.moth.setAttribute('opacity', quiet || cor < .3 ? 0 : 1)
-        if (!quiet) {   /* the moth loops the light, bumps it, loops again */
-          const tt = still ? 2.1 : t, a = tt * 3.1, r = 14 + 6 * Math.sin(tt * 1.3)
-          S.m.setAttribute('transform', `translate(${f1(Math.cos(a) * r)} ${f1(Math.sin(a * 1.7) * r * .55)})`)
-          const fl = .35 + .65 * Math.abs(Math.sin(tt * 38))
-          S.wl.setAttribute('ry', f1(2 * fl)); S.wr.setAttribute('ry', f1(2 * fl))
-        }
-        for (const f of S.fl) {   /* one corridor tube flickers, out of step with the others */
-          const ph = ((still ? 0 : t) + +f.dataset.k) % 17
-          f.setAttribute('opacity', (quiet || cor < .3 ? 0 : ph > 16.2 && ph < 16.8 && Math.sin(ph * 90) > 0 ? .15 : .9 * cor).toFixed(2))
-        }
-        /* the cat: tail swishes, eyes catch the light; asleep on the quiet slide */
-        const tt = still ? 1 : t
-        S.tail.setAttribute('d', `M-11 -5 C-24 -4 ${f1(-26 + 4 * Math.sin(tt * 1.7))} -16 ${f1(-20 + 5 * Math.sin(tt * 1.7 + .6))} -24`)
-        const blink = (tt % 6.3) < .16
-        S.eyes.setAttribute('opacity', quiet || blink || p > .86 ? 0 : 1)
-      },
-    },
-    { /* the LRT viaduct and the last train */
-      depth: .8,
-      draw: c => {
-        const out = [], y = 748
-        for (let x = -c.m; x < c.w + c.m; x += 340) { const col = tone(x, c.depth, .18); out.push(`<rect x="${f1(x - 11)}" y="${y + 18}" width="22" height="${G_ST - y - 18}" fill="${col}"/><path d="M${f1(x - 26)} ${y + 18}h52l-10 12h-32z" fill="${col}"/>`) }
-        for (let x = -c.m; x < c.w + c.m; x += 120) {
-          const col = tone(x, c.depth, .18), lit = mix(col, hour(pAt(x, c.depth)).mid, .4)
-          out.push(`<rect x="${f1(x)}" y="${y}" width="121" height="18" fill="${col}"/><rect x="${f1(x)}" y="${y - 8}" width="121" height="8" fill="${lit}" opacity=".8"/><rect x="${f1(x)}" y="${y + 16}" width="121" height="2" fill="#000" opacity=".25"/>`)
-        }
-        return out.join('')
-      },
-      live: () => {
-        const car = dx => `<g transform="translate(${dx} 0)"><path d="M6 0h84q8 0 10 8v22H-4V8q2-8 10-8z" fill="#D9E4E8"/><rect x="-4" y="20" width="104" height="6" fill="#8FA5AE"/>${[8, 30, 52, 74].map(x => `<rect x="${x}" y="5" width="16" height="11" rx="2" fill="#FFF3C4"/>`).join('')}</g>`
-        return `<g class="train" opacity="0"><g class="glow"><ellipse cx="100" cy="14" rx="150" ry="26" fill="#FFF3C4" opacity=".1"/></g>${car(0)}${car(104)}<circle cx="205" cy="20" r="3" fill="#FFF8DE"/></g>`
-      },
-      tick(node, t, still, cam, p, v) {
-        const tr = node.__t || (node.__t = node.querySelector('.train'))
-        const quiet = v?.el?.id === 's6'
-        /* the train runs relative to the camera, so every slide sees it pass once every 24 s (print: mid-frame) */
-        const per = 24, sp = 150, tt = still ? 11.4 : t
-        const ph = (tt % per) * sp - 520
-        const x = cam.x * .8 + ph
-        tr.setAttribute('transform', `translate(${f1(x)} 718)`)
-        tr.setAttribute('opacity', quiet || ph > 2400 ? 0 : (1 - .25 * sstep(.86, 1, p)).toFixed(2))
-      },
-    },
-    { /* the street: rain trees lit from below, LED lamps, a covered linkway, the playground */
-      depth: D_ST,
-      draw: c => {
-        const out = [], R = rng(55)
-        const gcol = x => tone(x, 1, .06)
-        /* ground and the road */
-        for (let x = -c.m; x < c.w + c.m; x += 400) {
-          const g = gcol(x), road = mix(g, '#000000', .2), p = pAt(x, 1)
-          out.push(`<rect x="${f1(x)}" y="${G_ST}" width="401" height="${1340 - G_ST}" fill="${g}"/><rect x="${f1(x)}" y="${G_ST + 56}" width="401" height="70" fill="${road}"/><rect x="${f1(x)}" y="${G_ST + 54}" width="401" height="3" fill="${mix(g, '#ffffff', .12)}"/>`)
-          if (isNight(p)) out.push(`<rect x="${f1(x)}" y="${G_ST + 90}" width="30" height="3" fill="#fff" opacity=".18"/><rect x="${f1(x + 200)}" y="${G_ST + 90}" width="30" height="3" fill="#fff" opacity=".18"/>`)
-        }
-        /* covered linkways */
-        for (let x = 300; x < c.w + c.m; x += 1500 + R() * 900) {
-          const L = 360 + R() * 300, col = gcol(x), p = pAt(x, 1), on = isNight(p) ? 1 : 0
-          out.push(`<path d="M${f1(x)} ${G_ST - 66}q${f1(L / 2)} -16 ${f1(L)} 0v8q${f1(-L / 2)} -14 ${f1(-L)} 0z" fill="${col}"/>`)
-          for (let k = 0; k <= L; k += 90) out.push(`<rect x="${f1(x + k - 3)}" y="${G_ST - 60}" width="6" height="60" fill="${col}"/>`)
-          if (on) out.push(`<rect x="${f1(x + 6)}" y="${G_ST - 56}" width="${f1(L - 12)}" height="40" fill="#E2FFF1" opacity=".07"/>`)
-        }
-        /* LED street lamps with a pool of light */
-        for (let x = 140; x < c.w + c.m; x += 640 + R() * 200) {
-          const col = gcol(x), p = pAt(x, 1), on = 1 - sstep(.86, .9, p)
-          out.push(`<rect x="${f1(x - 3)}" y="${G_ST - 210}" width="6" height="210" fill="${col}"/><path d="M${f1(x)} ${G_ST - 208}q0 -14 26 -14h18v6h-18q-20 0 -20 10z" fill="${col}"/>`)
-          if (on > .02) out.push(`<g opacity="${on.toFixed(2)}"><ellipse cx="${f1(x + 36)}" cy="${G_ST - 214}" rx="16" ry="5" fill="#FFF8E6" opacity=".9"/><ellipse cx="${f1(x + 36)}" cy="${G_ST - 205}" rx="60" ry="24" fill="#FFF2CF" opacity=".12" filter="url(#g14)"/><path d="M${f1(x + 26)} ${G_ST - 212}L${f1(x - 50)} ${G_ST + 30}H${f1(x + 130)}L${f1(x + 46)} ${G_ST - 212}Z" fill="url(#cone)" filter="url(#g6)"/><ellipse cx="${f1(x + 40)}" cy="${G_ST + 30}" rx="110" ry="16" fill="#FFF0C8" opacity=".12" filter="url(#g6)"/></g>`)
-        }
-        /* rain trees, the street's big umbrellas, undersides lit by the lamps */
-        for (let x = -c.m + 120; x < c.w + c.m; x += 700 + R() * 900) {
-          if (Math.abs(x - SEESAW_X) < 260) continue
-          const col = mix(gcol(x), '#000000', .1), p = pAt(x, 1), s = .9 + R() * .5, y = G_ST
-          const cr = []
-          for (let k = 0; k < 26; k++) { const a = (R() - .5) * 2, rr = (22 + R() * 26) * s; cr.push(`<circle cx="${f1(x + a * 170 * s)}" cy="${f1(y - 196 * s + a * a * 46 * s + (R() - .5) * 40 * s)}" r="${f1(rr)}"/>`) }
-          out.push(`<g filter="url(#pt)"><path d="M${f1(x - 9)} ${y}C${f1(x - 6)} ${f1(y - 70 * s)} ${f1(x - 40 * s)} ${f1(y - 120 * s)} ${f1(x - 90 * s)} ${f1(y - 150 * s)}h14C${f1(x - 20 * s)} ${f1(y - 130 * s)} ${f1(x)} ${f1(y - 120 * s)} ${f1(x + 4)} ${f1(y - 110 * s)}C${f1(x + 30 * s)} ${f1(y - 140 * s)} ${f1(x + 60 * s)} ${f1(y - 150 * s)} ${f1(x + 90 * s)} ${f1(y - 160 * s)}h12C${f1(x + 40 * s)} ${f1(y - 130 * s)} ${f1(x + 10)} ${f1(y - 80 * s)} ${f1(x + 9)} ${y}Z" fill="${col}"/>
-            <g fill="${col}">${cr.join('')}</g>
-            </g><ellipse cx="${f1(x + 10)}" cy="${f1(y - 168 * s)}" rx="${f1(140 * s)}" ry="${f1(16 * s)}" fill="${isNight(p) ? '#E9FFD8' : '#FFD2A0'}" opacity=".1" filter="url(#g14)"/>`)
-        }
-        /* the playground: a soft mat, a small climbing frame; the see-saw itself is live */
-        const px = SEESAW_X, pc = gcol(px)
-        out.push(`<ellipse cx="${px}" cy="${G_ST + 6}" rx="190" ry="14" fill="${mix(pc, '#8A4A5A', .35)}"/>
-          <g fill="none" stroke="${mix(pc, '#000', .1)}" stroke-width="7" stroke-linecap="round"><path d="M${px + 90} ${G_ST}v-86h70v86M${px + 90} ${G_ST - 50}h70"/><path d="M${px + 160} ${G_ST - 86}l44 86"/></g>`)
-        return DEFS + out.join('')
-      },
-      live: () => `<g class="seesaw" transform="translate(${SEESAW_X - 40} ${G_ST})">
-          <path d="M-12 0L0 -26L12 0Z" fill="#081620"/>
-          <g class="plank" transform="translate(0 -26) rotate(-9)"><rect x="-110" y="-5" width="220" height="10" rx="5" fill="#0A1A24"/><path d="M-96 -5v-14M96 -5v-14" stroke="#0A1A24" stroke-width="5" stroke-linecap="round"/></g>
-        </g>`,
-      tick(node, t, still, cam, p, v) {
-        const pl = node.__p || (node.__p = node.querySelector('.plank'))
-        /* the see-saw sits tipped; on the Balance Beam slide it levels with the beam (V2.beamAt) */
-        let a = -9
-        if (v?.el?.id === 's5') { const b = window.V2?.beamAngle?.(); if (b != null) a = b * .6 }
-        pl.setAttribute('transform', `translate(0 -26) rotate(${f1(a)})`)
-      },
-    },
-    { /* the hedge */
-      depth: 1.3,
-      draw: c => {
-        const R = rng(12), bumps = []
-        for (let x = -c.m; x < c.w + c.m; x += 40 + R() * 50) bumps.push(`<circle cx="${f1(x)}" cy="${f1(1078 + R() * 14)}" r="${f1(30 + R() * 26)}"/>`)
-        const out = []
-        for (let x = -c.m; x < c.w + c.m; x += 600) out.push(`<rect x="${f1(x)}" y="1070" width="601" height="300" fill="${tone(x, 1.3, 0)}"/>`)
-        return out.join('') + `<g fill="${tone(c.w / 2, 1.3, 0)}" filter="url(#pt)">${bumps.join('')}</g>` + DEFS
-      },
-    },
-  ]
-
-  Pack.pan.scene({ width: W, seed: 7, lift: .02, entry: 0, printT: 14, sky: sky(), skyTop: p => { const h = hour(p); return `${h.top} ${h.top} ${h.mid}` }, planes })
-
-  window.V2 = Object.assign(window.V2 || {}, {
-    STOP, W, hour, KAI, D_KAI, kaiWin, KAI_WIN, REVEAL,
-    stop: (id, o = {}) => Pack.pan.stop(id, { x: (+id.slice(1)) * STOP, ...o }),
-  })
-})()
-;
-</script>
-<script>
 /* lib/stitch-field.js */
 ;/* Stitch field (carry) · the cloth is the world. 1,000 cross-stitches on one aida grid (20 px holes, 96 × 54 cells)
    re-form into every slide's figure: the wordmark, a 941-of-1,000 block, a tag outline, three hoops, a 4-week strip,
@@ -10400,543 +9681,6 @@ html.print #s16 .rv-swarm-glow{transition:none}
       g.innerHTML = `<path class="shadow" d="${d}"/><path class="run" d="${d}" mask="url(#tm${i}-${sec.id})"/><mask id="tm${i}-${sec.id}" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080"><path class="reveal" pathLength="1" d="${d}"/></mask><circle class="knot" cx="${x0 - 2}" cy="${y0}" r="7"/><path class="needle" d="M${x1 - 30} ${y1 - 7} L ${x1 + 4} ${y1} L ${x1 - 30} ${y1 + 7} Z"/>`
     })
   }
-})()
-;
-</script>
-<script>
-/* lib/street.js */
-;/* Pack "pan-street" (carry, for Pack.pan) · "Pasar street": one evening street of Kuala Lumpur shophouses, declared as the Pack.pan panorama.
-   Each slide is a stop along the street, and the sky goes golden hour → dusk violet → night with lit signs as the
-   camera walks. Planes (back to front): sky furniture (sun, swiftlets, stars, moon) · clouds · the far KL skyline
-   (twin towers and the TV tower, windows light at night) · the LRT viaduct and a train on one clock · the shophouse
-   row (five-foot-way arches, pastel facades, louvred shutters, signboards, a kopitiam, Kedai Aiman, the studio
-   upstairs, the night market) · lights (night veil, windows, lightbox signboards, lanterns, commuters with lit
-   phones, the Playables neon) · the road (a motorbike rider in a yellow raincoat).
-   window.Street = { W, STOPS, neon(uid), NEON } so slide 0 can draw the same sign the street carries.
-   Brand params: window.STREET_CONFIG = { word, hero, kopi, runcit, phone, names: [...], stops: [...] }, set in a lib
-   file that loads first (src/lib/00-street-config.js). word = the neon on the flagship signboard; hero = the seller's
-   shop sign (its shelves hold caps in four colours); stops = the seven camera stops (x of the view's left edge). */
-;(() => {
-  const CFG = Object.assign({ word: 'Brand', hero: 'KEDAI AIMAN', kopi: 'KOPITIAM', runcit: 'KEDAI RUNCIT', phone: 'KEDAI HP',
-    names: ['DOBI', 'KEDAI GUNTING', 'FARMASI', 'KEDAI KASUT', 'BAKERI', 'JAM & KUNCI', 'KEDAI PAYUNG', 'KEDAI KAIN', 'KEDAI HP', 'MAMAK', 'KEDAI BUKU', 'KEDAI BUNGA', 'KEDAI MAINAN', 'KEDAI EMAS', 'KEDAI BASIKAL'],
-    stops: [0, 1500, 2990, 4490, 5980, 7480, 8980] }, window.STREET_CONFIG || {})
-  const W = 10900, STOPS = CFG.stops
-  const rng = a => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 }
-  const f1 = v => (+v).toFixed(1)
-  const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x
-  const sstep = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t) }
-  const hx = s => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16))
-  const mix = (a, b, t) => { const A = hx(a), B = hx(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join('') }
-  const ramp = (st, p) => { let i = 0; while (i < st.length - 2 && p > st[i + 1][0]) i++; const a = st[i], b = st[i + 1], t = clamp((p - a[0]) / (b[0] - a[0])); return a.slice(1).map((c, j) => mix(c, b[j + 1], t)) }
-  const FONT = 'Geist, system-ui, sans-serif'
-
-  /* ---------- the sky: golden hour → dusk violet → night (indigo, never black) ---------- */
-  const SKY = [
-    [0, '#A23F4D', '#E2794E', '#FFC46A'],
-    [.167, '#963C57', '#D86C52', '#FFB264'],
-    [.333, '#76396E', '#BC5C6C', '#F5936A'],
-    [.5, '#55377F', '#8D527F', '#E0807A'],
-    [.666, '#3D3285', '#63458F', '#B0618B'],
-    [.833, '#2F2B7D', '#48398C', '#7E4F9A'],
-    [1, '#29286F', '#3A3388', '#5C4096'],
-  ]
-  const night = p => sstep(.18, .92, p)          /* how dark the street is */
-  const lit = p => sstep(.3, .78, p)             /* how lit the signs and lanterns are */
-
-  /* ---------- street geometry (depth-1 plane coordinates) ---------- */
-  const G = 960, AR = 790, SB0 = 736, SB1 = 782, FH = 165, PAR = 505
-  const R = rng(20261205)
-  const COLS = ['#E9B04C', '#7CC3AE', '#EA8E74', '#9DC2E6', '#F1D088', '#C6A2DA', '#F0A39C', '#93BC8C', '#F3BE8E', '#8FD0C9']
-  const SHUT = ['#2F6B55', '#1F5E78', '#7A2E3A', '#3E4E8C', '#2E7268', '#8A4B2A']
-  const BOARDS = [['#B8322A', '#FFF3DC'], ['#1F6B4A', '#FFF3DC'], ['#22508F', '#FFF3DC'], ['#F2C230', '#2A1E2E'], ['#7A2E6E', '#FFF3DC'], ['#E8E1D0', '#9E2A22']]
-  const NAMES = CFG.names
-  const SPECIAL = [
-    { x: 240, w: 1440, kind: 'flag' },
-    { x: 1680, w: 450, kind: 'shop', name: CFG.runcit, goods: 1, st: 2 },
-    { x: 3110, w: 470, kind: 'kopi', name: CFG.kopi, st: 2 },
-    { x: 4640, w: 450, kind: 'aiman', name: CFG.hero, st: 2 },
-    { x: 7000, w: 400, kind: 'shop', name: CFG.phone, st: 3 },
-    { x: 8870, w: 430, kind: 'studio', st: 3 },
-  ]
-  const shops = []
-  {
-    let cur = -560, ni = 0
-    const fill = (a, b) => {
-      const n = Math.max(1, Math.round((b - a) / 360)), w0 = (b - a) / n
-      for (let i = 0; i < n; i++) shops.push({ x: a + i * w0, w: w0, kind: 'shop', st: R() < .3 ? 3 : 2, name: NAMES[ni++ % NAMES.length], goods: R() < .35 })
-    }
-    for (const s of SPECIAL) { if (s.x > cur) fill(cur, s.x); shops.push({ ...s }); cur = s.x + s.w }
-    fill(cur, W + 560)
-    shops.forEach((s, i) => {
-      s.i = i
-      s.col = s.kind === 'flag' ? '#EFA45C' : s.kind === 'aiman' ? '#F4D27E' : s.kind === 'kopi' ? '#8FD0B8' : COLS[i % COLS.length]
-      s.shut = SHUT[(i * 5) % SHUT.length]
-      s.trim = '#FBEFD6'
-      s.par = ['gable', 'arch', 'step', 'flat'][i % 4]
-      s.board = s.kind === 'aiman' ? ['#C8362B', '#FFF3DC'] : s.kind === 'kopi' ? ['#1F6B4A', '#FFE9B0'] : BOARDS[(i * 3) % BOARDS.length]
-      s.top = s.kind === 'flag' ? 280 : PAR - ((s.st || 2) - 2) * FH
-      s.lant = s.kind === 'kopi' || s.kind === 'aiman' || (s.kind === 'shop' && R() < .4)
-      s.market = s.x > 9350
-    })
-  }
-
-  /* ---------- the Playables neon on the flagship signboard (also drawn by slide 0, in the same place) ---------- */
-  const NEON = { cx: 960, cy: 465, fs: 176, word: CFG.word, board: [330, 338, 1260, 254] }
-  const glowFilter = (id, color, k = 1) => `<filter id="${id}" x="-30%" y="-90%" width="160%" height="280%" color-interpolation-filters="sRGB">
-      <feMorphology in="SourceAlpha" operator="dilate" radius="1.2" result="d"/>
-      <feGaussianBlur in="d" stdDeviation="${3 * k}" result="b1"/><feGaussianBlur in="d" stdDeviation="${11 * k}" result="b2"/><feGaussianBlur in="d" stdDeviation="${30 * k}" result="b3"/>
-      <feMerge result="m"><feMergeNode in="b3"/><feMergeNode in="b2"/><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="b1"/></feMerge>
-      <feFlood flood-color="${color}"/><feComposite in2="m" operator="in" result="g"/>
-      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`
-  /* the mark: the Play app icon (a rounded square around a play triangle), bent from one tube */
-  const MARK = (x, y, s) => `<path d="M${x + s * .28} ${y}H${x + s * .72}Q${x + s} ${y} ${x + s} ${y + s * .28}V${y + s * .72}Q${x + s} ${y + s} ${x + s * .72} ${y + s}H${x + s * .28}Q${x} ${y + s} ${x} ${y + s * .72}V${y + s * .28}Q${x} ${y} ${x + s * .28} ${y}Z"/><path d="M${x + s * .4} ${y + s * .3}L${x + s * .72} ${y + s * .5}L${x + s * .4} ${y + s * .7}Z"/>`
-  function neon(uid, on = 1) {
-    const { cx, cy, fs, word } = NEON, ms = fs * .86, gap = fs * .26, wordW = fs * .555 * word.length   /* layout estimate; slide 0 re-centres after fonts load */
-    const x0 = cx - (ms + gap + wordW) / 2, my = cy - ms / 2 + fs * .02, tx = x0 + ms + gap, ty = cy + fs * .35
-    const letters = [...word].map((ch, i) => `<tspan data-i="${i + 1}">${ch}</tspan>`).join('')
-    return `<g class="cy-ps-neon" data-on="${on}">
-      <defs>${glowFilter(`nw-${uid}`, '#FF6A2A')}${glowFilter(`nm-${uid}`, '#FFC83A')}</defs>
-      <g class="cy-ps-neon-glass" fill="none" stroke="rgba(255,240,225,.2)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">${MARK(x0, my, ms)}</g>
-      <text class="cy-ps-neon-glasst" x="${f1(tx)}" y="${f1(ty)}" font-family="${FONT}" font-weight="300" font-size="${fs}" letter-spacing="2" fill="rgba(255,240,225,.16)">${word}</text>
-      <g class="cy-ps-neon-mark" fill="none" stroke="#FFF4C8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#nm-${uid})" opacity="${on}">${MARK(x0, my, ms)}</g>
-      <text class="cy-ps-neon-word" x="${f1(tx)}" y="${f1(ty)}" font-family="${FONT}" font-weight="300" font-size="${fs}" letter-spacing="2" fill="#FFE9DA" filter="url(#nw-${uid})">${letters.replace(/<tspan /g, `<tspan fill-opacity="${on}" `)}</text>
-    </g>`
-  }
-  /* the signboard itself (drawn above the night veil so the board stays deep teal at every hour) */
-  function boardSVG() {
-    const [bx, by, bw, bh] = NEON.board
-    let rv = ''; for (let k = 0; k < 14; k++) { const rx = bx + 20 + k * (bw - 40) / 13; rv += `<circle cx="${f1(rx)}" cy="${by - 12}" r="3.5"/><circle cx="${f1(rx)}" cy="${by + bh + 12}" r="3.5"/>` }
-    return `<rect x="${bx - 16}" y="${by - 16}" width="${bw + 32}" height="${bh + 32}" rx="10" fill="#B8862F"/><rect x="${bx - 9}" y="${by - 9}" width="${bw + 18}" height="${bh + 18}" rx="6" fill="#E2B456"/>`
-      + `<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="4" fill="#123B39"/><rect x="${bx}" y="${by}" width="${bw}" height="${bh * .45}" rx="4" fill="#fff" opacity=".05"/><g fill="#7A5A1E">${rv}</g>`
-  }
-  /* centre the sign on the board once Geist has loaded (the word's real width) */
-  function centreNeon(g) {
-    const t = g.querySelector('.cy-ps-neon-word'), gt = g.querySelector('.cy-ps-neon-glasst')
-    let w = 0
-    try { w = t.getComputedTextLength() } catch { return false }
-    if (!w) return false
-    const { cx, fs } = NEON, ms = fs * .86, gap = fs * .26, x0 = cx - (ms + gap + w) / 2
-    const cur = parseFloat(g.querySelector('.cy-ps-neon-mark path').getAttribute('d').slice(1))
-    const dx = x0 - (cur - ms * .28)
-    for (const p of g.querySelectorAll('.cy-ps-neon-mark,.cy-ps-neon-glass')) p.setAttribute('transform', `translate(${f1(dx)} 0)`)
-    for (const e of [t, gt]) e.setAttribute('x', f1(x0 + ms + gap))
-    return true
-  }
-
-  /* ---------- static drawing: one shophouse ---------- */
-  function windowSVG(cx, y, ww, wh, s, open, arch) {
-    const x = cx - ww / 2, r = arch ? ww / 2 : 6
-    const shape = arch ? `M${f1(x)} ${f1(y + wh)}V${f1(y + r)}A${f1(r)} ${f1(r)} 0 0 1 ${f1(x + ww)} ${f1(y + r)}V${f1(y + wh)}Z` : `M${f1(x)} ${f1(y + wh)}V${f1(y)}H${f1(x + ww)}V${f1(y + wh)}Z`
-    let o = `<path d="${shape}" fill="${s.trim}" transform="translate(0 0)" stroke="${s.trim}" stroke-width="12" stroke-linejoin="round"/>`
-    if (open) {
-      o += `<path d="${shape}" fill="#2B2036"/>`
-      /* shutters folded open against the wall */
-      o += `<rect x="${f1(x - ww * .36 - 7)}" y="${f1(y + (arch ? r * .6 : 0))}" width="${f1(ww * .32)}" height="${f1(wh - (arch ? r * .6 : 0))}" fill="${s.shut}"/><rect x="${f1(x + ww + 7 + ww * .04)}" y="${f1(y + (arch ? r * .6 : 0))}" width="${f1(ww * .32)}" height="${f1(wh - (arch ? r * .6 : 0))}" fill="${s.shut}"/>`
-    } else {
-      o += `<path d="${shape}" fill="${s.shut}"/>`
-      let l = ''
-      for (let yy = y + (arch ? r : 10); yy < y + wh - 6; yy += 9) l += `M${f1(x + 5)} ${f1(yy)}H${f1(x + ww - 5)}`
-      o += `<path d="${l}M${f1(cx)} ${f1(y + (arch ? 4 : 2))}V${f1(y + wh)}" stroke="rgba(0,0,0,.28)" stroke-width="2.4" fill="none"/>`
-    }
-    o += `<rect x="${f1(x - 10)}" y="${f1(y + wh + 4)}" width="${f1(ww + 20)}" height="8" fill="${s.trim}"/><rect x="${f1(x - 10)}" y="${f1(y + wh + 12)}" width="${f1(ww + 20)}" height="4" fill="rgba(40,20,40,.18)"/>`
-    return o
-  }
-  function shopSVG(s) {
-    const { x, w, col, trim } = s, top = s.top, cx = x + w / 2
-    let o = ''
-    o += `<path d="M${f1(x - 4)} ${top + 16}L${f1(x + 22)} ${top - 10}H${f1(x + w - 22)}L${f1(x + w + 4)} ${top + 16}Z" fill="#A24E3A"/>`
-    /* parapet ornament */
-    if (s.kind !== 'flag') {
-      if (s.par === 'gable') o += `<path d="M${f1(cx - 80)} ${top + 6}L${f1(cx)} ${top - 34}L${f1(cx + 80)} ${top + 6}Z" fill="${col}" stroke="${trim}" stroke-width="6" stroke-linejoin="round"/>`
-      if (s.par === 'arch') o += `<path d="M${f1(cx - 60)} ${top + 4}A60 44 0 0 1 ${f1(cx + 60)} ${top + 4}Z" fill="${col}" stroke="${trim}" stroke-width="6"/><circle cx="${f1(cx)}" cy="${top - 10}" r="11" fill="${s.shut}"/>`
-      if (s.par === 'step') o += `<rect x="${f1(cx - 90)}" y="${top - 22}" width="180" height="30" fill="${col}"/><rect x="${f1(cx - 46)}" y="${top - 42}" width="92" height="24" fill="${col}"/><rect x="${f1(cx - 92)}" y="${top - 24}" width="184" height="5" fill="${trim}"/><rect x="${f1(cx - 48)}" y="${top - 44}" width="96" height="5" fill="${trim}"/>`
-    } else {
-      o += `<path d="M${f1(cx - 170)} ${top + 6}A170 70 0 0 1 ${f1(cx + 170)} ${top + 6}Z" fill="${col}" stroke="${trim}" stroke-width="8"/><circle cx="${f1(cx)}" cy="${top - 22}" r="20" fill="#2B2036" stroke="${trim}" stroke-width="6"/>`
-    }
-    o += `<rect x="${f1(x)}" y="${top}" width="${f1(w)}" height="${G - top}" fill="${col}"/>`
-    o += `<rect x="${f1(x)}" y="${top}" width="${f1(w)}" height="${G - top}" fill="url(#shade)"/>`
-    if (s.par === 'flat' && s.kind !== 'flag') { let b = ''; for (let k = x + 24; k < x + w - 20; k += 22) b += `<rect x="${f1(k)}" y="${top + 8}" width="9" height="24" rx="4"/>`; o += `<g fill="${trim}" opacity=".9">${b}</g>` }
-    o += `<rect x="${f1(x - 6)}" y="${top + 36}" width="${f1(w + 12)}" height="10" fill="${trim}"/><rect x="${f1(x)}" y="${top + 46}" width="${f1(w)}" height="6" fill="rgba(40,20,40,.2)"/>`
-    /* pilasters */
-    o += `<rect x="${f1(x + 6)}" y="${top + 46}" width="16" height="${AR - top - 46}" fill="${trim}" opacity=".75"/><rect x="${f1(x + w - 22)}" y="${top + 46}" width="16" height="${AR - top - 46}" fill="${trim}" opacity=".75"/>`
-    if (s.kind === 'flag') {
-      /* the Playables signboard: deep teal with a brass frame and rivets */
-      const [bx, by, bw] = NEON.board
-      o += `<rect x="${bx}" y="${by + NEON.board[3] + 22}" width="${bw}" height="10" fill="rgba(40,20,40,.22)"/>`
-      for (let k = 0; k < 8; k++) o += windowSVG(x + 110 + k * (w - 220) / 7, 618, 70, 96, s, k % 3 === 1, false)
-    } else {
-      const n = w >= 380 ? 3 : 2, gap = (w - 40) / n, ww = Math.min(76, gap * .44)
-      for (let f = 0; f < (s.st || 2) - 1; f++) {
-        const y = 584 - f * FH
-        o += `<rect x="${f1(x)}" y="${y - 22}" width="${f1(w)}" height="6" fill="${trim}" opacity=".7"/>`
-        for (let k = 0; k < n; k++) {
-          const open = s.kind === 'studio' ? f === 1 && k > 0 : ((s.i * 7 + k * 3 + f * 5) % 5) < 2
-          o += windowSVG(x + 20 + gap * (k + .5), y, ww, 116, s, open, (s.i + f) % 3 === 0)
-          ;(s.wins ||= []).push({ cx: x + 20 + gap * (k + .5), y, ww, wh: 116, open, arch: (s.i + f) % 3 === 0, f })
-        }
-      }
-      /* the signboard band */
-      const [bc] = s.board
-      if (s.name) o += `<rect x="${f1(x + 14)}" y="${SB0 - 4}" width="${f1(w - 28)}" height="${SB1 - SB0 + 8}" rx="3" fill="rgba(40,20,40,.35)"/><rect x="${f1(x + 16)}" y="${SB0}" width="${f1(w - 32)}" height="${SB1 - SB0}" rx="2" fill="${bc}"/><rect x="${f1(x + 16)}" y="${SB0}" width="${f1(w - 32)}" height="${SB1 - SB0}" fill="url(#board)"/>`
-    }
-    /* the arcade beam, then the five-foot way: arched openings between pillars */
-    o += `<rect x="${f1(x)}" y="${AR}" width="${f1(w)}" height="12" fill="${trim}"/>`
-    const nOpen = s.kind === 'flag' ? 6 : 2, ow = w / nOpen
-    s.opens = []
-    for (let k = 0; k < nOpen; k++) {
-      const a = x + k * ow + 14, b = x + (k + 1) * ow - 14, m = (a + b) / 2
-      o += `<path d="M${f1(a)} ${G}V${AR + 58}Q${f1(m)} ${AR + 6} ${f1(b)} ${AR + 58}V${G}Z" fill="#3A2840"/>`
-      /* the shopfront at the back of the walkway */
-      const ix = a + 12, iw = b - a - 24, iy = AR + 66
-      if (s.kind === 'kopi') {
-        o += `<rect x="${f1(ix)}" y="${iy}" width="${f1(iw)}" height="${G - iy - 30}" fill="#5B4256"/>`
-        /* marble tables and stools on the five-foot way */
-        for (const dx of [.28, .72]) { const tx = a + (b - a) * dx; o += `<ellipse cx="${f1(tx)}" cy="${G - 46}" rx="30" ry="6" fill="#EDE7E1"/><rect x="${f1(tx - 3)}" y="${G - 44}" width="6" height="40" fill="#2A1E2E"/><rect x="${f1(tx - 16)}" y="${G - 6}" width="32" height="5" fill="#2A1E2E"/><rect x="${f1(tx - 46)}" y="${G - 26}" width="14" height="26" rx="3" fill="#C8362B"/><rect x="${f1(tx + 32)}" y="${G - 26}" width="14" height="26" rx="3" fill="#C8362B"/>` }
-      } else if (s.goods || s.kind === 'aiman') {
-        o += `<rect x="${f1(ix)}" y="${iy}" width="${f1(iw)}" height="${G - iy}" fill="#5B4256"/>`
-        /* shelves of goods (Kedai Aiman: caps in four colours) */
-        const caps = ['#FFFFFF', '#D63A34', '#24356E', '#1B1B2F']
-        for (let r = 0; r < 3; r++) {
-          const sy = iy + 24 + r * 30
-          o += `<rect x="${f1(ix + 4)}" y="${sy + 12}" width="${f1(iw - 8)}" height="4" fill="#C9A27A"/>`
-          for (let q = 0; q < Math.floor((iw - 12) / 22); q++) {
-            const gx = ix + 10 + q * 22
-            o += s.kind === 'aiman' ? `<path d="M${f1(gx)} ${sy + 12}a9 9 0 0 1 18 0h4v1h-22z" fill="${caps[(q + r) % 4]}"/>` : `<rect x="${f1(gx)}" y="${sy + (q % 2 ? 0 : 3)}" width="16" height="${q % 2 ? 12 : 9}" rx="2" fill="${COLS[(q * 3 + r + s.i) % COLS.length]}"/>`
-          }
-        }
-        o += `<rect x="${f1(ix + iw * .3)}" y="${G - 34}" width="${f1(iw * .4)}" height="34" fill="#7A5A4A"/>`
-      } else {
-        /* a roller shutter half up over a lit doorway */
-        const sh = (s.i + k) % 3 === 0 ? .78 : .35
-        o += `<rect x="${f1(ix)}" y="${iy}" width="${f1(iw)}" height="${G - iy}" fill="#5B4256"/>`
-        let l = ''; for (let yy = iy + 4; yy < iy + (G - iy) * sh; yy += 6) l += `M${f1(ix)} ${f1(yy)}H${f1(ix + iw)}`
-        o += `<rect x="${f1(ix)}" y="${iy}" width="${f1(iw)}" height="${f1((G - iy) * sh)}" fill="#8E8597"/><path d="${l}" stroke="rgba(30,20,40,.35)" stroke-width="1.6"/>`
-      }
-      s.opens.push({ a, b, m, iy, ix, iw })
-    }
-    /* pillars */
-    for (let k = 0; k <= nOpen; k++) {
-      const px = x + k * ow
-      o += `<rect x="${f1(px - 14)}" y="${AR + 10}" width="28" height="${G - AR - 10}" fill="${col}"/><rect x="${f1(px - 14)}" y="${AR + 10}" width="28" height="${G - AR - 10}" fill="rgba(40,20,40,.12)"/><rect x="${f1(px - 18)}" y="${AR + 52}" width="36" height="8" fill="${trim}"/><rect x="${f1(px - 17)}" y="${G - 28}" width="34" height="28" fill="rgba(40,20,40,.3)"/>`
-    }
-    return o
-  }
-  /* a shophouse's silhouette (roof, body and parapet ornament), for the night veil */
-  function outline(s) {
-    const { x, w, top } = s, cx = x + w / 2
-    let d = `M${f1(x - 4)} ${G}V${top + 16}L${f1(x + 22)} ${top - 10}H${f1(x + w - 22)}L${f1(x + w + 4)} ${top + 16}V${G}Z`
-    if (s.kind === 'flag') d += `M${f1(cx - 175)} ${top + 6}A175 75 0 0 1 ${f1(cx + 175)} ${top + 6}Z`
-    else if (s.par === 'gable') d += `M${f1(cx - 84)} ${top + 6}L${f1(cx)} ${top - 38}L${f1(cx + 84)} ${top + 6}Z`
-    else if (s.par === 'arch') d += `M${f1(cx - 64)} ${top + 4}A64 48 0 0 1 ${f1(cx + 64)} ${top + 4}Z`
-    else if (s.par === 'step') d += `M${f1(cx - 92)} ${top + 8}V${top - 25}H${f1(cx + 92)}V${top + 8}ZM${f1(cx - 48)} ${top - 18}V${top - 45}H${f1(cx + 48)}V${top - 18}Z`
-    return d
-  }
-  /* the night market: stalls under striped canopies in front of the shophouses at the end of the street */
-  const stalls = []
-  { const Rm = rng(77); for (let x = 9440; x < W + 500; x += 250 + Rm() * 40) stalls.push({ x, w: 220 + Rm() * 20, c: [['#C8362B', '#F6EBDD'], ['#2457A8', '#F2D24A'], ['#E0662E', '#FCEBD6'], ['#1F7A5A', '#F4E6C8']][stalls.length % 4], smoke: stalls.length % 3 === 1 }) }
-  function stallSVG(s) {
-    const { x, w, c } = s, y = 812
-    let o = `<rect x="${f1(x + 10)}" y="${y}" width="5" height="${G + 10 - y}" fill="#2A1E2E"/><rect x="${f1(x + w - 15)}" y="${y}" width="5" height="${G + 10 - y}" fill="#2A1E2E"/>`
-    let stripes = ''
-    for (let k = 0; k < 8; k++) stripes += `<path d="M${f1(x - 14 + k * (w + 28) / 8)} ${y}L${f1(x + 8 + k * (w - 16) / 8)} ${y - 46}H${f1(x + 8 + (k + 1) * (w - 16) / 8)}L${f1(x - 14 + (k + 1) * (w + 28) / 8)} ${y}Z" fill="${k % 2 ? c[1] : c[0]}"/>`
-    o += stripes
-    for (let k = 0; k < 8; k++) o += `<path d="M${f1(x - 14 + k * (w + 28) / 8)} ${y}a${f1((w + 28) / 16)} 12 0 0 0 ${f1((w + 28) / 8)} 0Z" fill="${k % 2 ? c[1] : c[0]}"/>`
-    o += `<rect x="${f1(x - 4)}" y="${G - 70}" width="${f1(w + 8)}" height="14" rx="3" fill="#8A5A3A"/><rect x="${f1(x)}" y="${G - 56}" width="${f1(w)}" height="66" fill="#5E3E36"/>`
-    let goods = ''; const Rg = rng(Math.round(x))
-    for (let k = 0; k < 9; k++) goods += `<rect x="${f1(x + 8 + k * (w - 16) / 9)}" y="${G - 70 - 8 - Rg() * 10}" width="${f1((w - 16) / 9 - 4)}" height="18" rx="4" fill="${['#F2C230', '#E9574A', '#8FD0B8', '#F6EBDD', '#E0662E'][k % 5]}"/>`
-    return o + goods
-  }
-
-  /* ---------- the far city: KL skyline at depth .14 ---------- */
-  const skyline = []
-  { const Rs = rng(31); for (let x = -500; x < 3300; x += 60 + Rs() * 90) skyline.push({ x, w: 50 + Rs() * 70, h: 60 + Rs() * Rs() * 170 }) }
-  const TWIN = 2520, TOWER = 1260
-  function twinTower(cx) {
-    const tw = (x) => { const b = 600; return `M${x - 34} ${b}V340L${x - 28} 330V250L${x - 20} 240V190L${x - 12} 182V150L${x - 4} 140V80H${x + 4}V140L${x + 12} 150V182L${x + 20} 190V240L${x + 28} 250V330L${x + 34} 340V${b}Z` }
-    return `<path d="${tw(cx - 70)}${tw(cx + 70)}"/><rect x="${cx - 40}" y="300" width="80" height="9"/><path d="M${cx - 40} 309L${cx - 20} 345M${cx + 40} 309L${cx + 20} 345" stroke-width="5"/>`
-  }
-  function tvTower(cx) { return `<path d="M${cx - 9} 600L${cx - 5} 340H${cx + 5}L${cx + 9} 600Z"/><ellipse cx="${cx}" cy="330" rx="30" ry="15"/><rect x="${cx - 20}" y="312" width="40" height="10" rx="5"/><rect x="${cx - 2}" y="210" width="4" height="104"/>` }
-
-  /* ---------- walkers: commuters along the five-foot way, heads down in their phones ---------- */
-  const WALK = 12
-  const SHIRTS = ['#D63A34', '#24356E', '#2BA59A', '#F2C230', '#7B4FB0', '#E9824A', '#3E7BD6', '#E9E3D6', '#C8362B', '#1F7A5A', '#F0A39C', '#5C6BC0']
-  function walkerSVG(k, u) {
-    const c = SHIRTS[k % SHIRTS.length], skin = ['#8A5A3A', '#C68B5E', '#5E3A26', '#E2B38A'][k % 4], hair = '#1E1424'
-    /* local origin: feet at (0,0), facing right; legs and arm swing on the clock */
-    return `<g class="wk" data-k="${k}">
-      <g class="lg"><path class="l1" d="M-3 -40L-6 0" stroke="#2A2236" stroke-width="9" stroke-linecap="round"/><path class="l2" d="M3 -40L6 0" stroke="#3A3046" stroke-width="9" stroke-linecap="round"/></g>
-      <rect x="-14" y="-82" width="28" height="46" rx="12" fill="${c}"/>
-      ${k % 3 === 0 ? `<rect x="-20" y="-78" width="10" height="28" rx="4" fill="#5B3B2E"/>` : ''}
-      <circle cx="2" cy="-94" r="11" fill="${skin}"/><path d="M-9 -96a11 11 0 0 1 22 -2l-4 -1z" fill="${hair}"/>
-      <path d="M8 -74L18 -82L16 -92" fill="none" stroke="${c}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <rect class="ph" x="12" y="-100" width="8" height="13" rx="2" fill="#CFE9FF"/>
-      <circle class="phg" cx="14" cy="-94" r="16" fill="url(#${u}phg)" opacity="0"/>
-    </g>`
-  }
-
-  /* ---------- the scene ---------- */
-  const DEFS = `<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#2A1030" stop-opacity=".16"/></linearGradient>
-    <linearGradient id="board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>`
-
-  Pack.pan.scene({
-    width: W, lift: .05, entry: 0, printT: 14, seed: 5,
-    sky: p => { const [a, b, c] = ramp(SKY, p); return `linear-gradient(180deg,${a} 0%,${b} 50%,${c} 78%,${c} 100%)` },
-    skyTop: p => ramp(SKY, p)[0],
-    planes: [
-      { /* sky furniture: the low sun, a swiftlet flock at golden hour, stars and a crescent moon at night */
-        depth: 0,
-        live: c => {
-          const Rr = rng(91), st = []
-          for (let i = 0; i < 120; i++) st.push(`<circle cx="${f1(Rr() * 1920)}" cy="${f1(Math.pow(Rr(), 1.5) * 560)}" r="${(.7 + Rr() * Rr() * 1.7).toFixed(2)}"${i < 16 ? ` class="tw" data-k="${(Rr() * 6.3).toFixed(2)}"` : ''}/>`)
-          const birds = Array.from({ length: 9 }, (_, i) => `<path class="bd" data-k="${i}" d="M-9 0Q-4 -5 0 0Q4 -5 9 0" fill="none" stroke="#3A1E36" stroke-width="2.2" stroke-linecap="round"/>`).join('')
-          return `<defs><radialGradient id="${c.uid}g"><stop offset="0" stop-color="#FFE7B0" stop-opacity=".9"/><stop offset=".2" stop-color="#FFC36A" stop-opacity=".45"/><stop offset="1" stop-color="#FF8A4A" stop-opacity="0"/></radialGradient></defs>
-            <g class="stars" fill="#FFF6E4" opacity="0">${st.join('')}</g>
-            <g class="sun"><circle r="420" fill="url(#${c.uid}g)"/><circle r="62" fill="#FFE2A0"/><circle r="62" fill="#FFF3D2" opacity=".55" transform="translate(-8 -8) scale(.8)"/></g>
-            <g class="moon" opacity="0"><circle r="34" fill="#FFF4DA"/><circle cx="14" cy="-8" r="30" fill="#2F2B7D" class="bite"/></g>
-            <g class="birds">${birds}</g>`
-        },
-        tick(node, t, still, cam, p) {
-          const S = node.__s || (node.__s = { stars: node.querySelector('.stars'), tw: [...node.querySelectorAll('.tw')], sun: node.querySelector('.sun'), moon: node.querySelector('.moon'), bite: node.querySelector('.bite'), bd: [...node.querySelectorAll('.bd')], birds: node.querySelector('.birds'), p: -1 })
-          if (S.p !== p) {
-            S.p = p
-            S.sun.setAttribute('transform', `translate(1740 ${f1(330 + 520 * sstep(0, .45, p))})`)
-            S.sun.setAttribute('opacity', (1 - sstep(.3, .45, p)).toFixed(3))
-            S.stars.setAttribute('opacity', sstep(.5, .9, p).toFixed(3))
-            S.moon.setAttribute('transform', `translate(1640 ${f1(250 - 60 * sstep(.6, 1, p))})`)
-            S.moon.setAttribute('opacity', sstep(.62, .82, p).toFixed(3))
-            S.bite.setAttribute('fill', ramp(SKY, p)[0])
-            S.birds.setAttribute('opacity', (1 - sstep(.3, .5, p)).toFixed(3))
-          }
-          if (p > .5) for (const s of S.tw) s.setAttribute('opacity', (.3 + .7 * Math.abs(Math.sin(t * 1.1 + +s.dataset.k))).toFixed(2))
-          if (p < .5) {   /* swiftlets wheel home over the rooftops in a loose flock, every 30 s */
-            const ph = still ? 9 : t % 30, u = ph / 14
-            for (const b of S.bd) {
-              const k = +b.dataset.k, x = -60 + u * 2100 + Math.sin(k * 2.3) * 70, y = 420 - u * 90 + Math.cos(k * 1.7 + u * 6) * 26 + k * 6
-              const fl = .55 + .45 * Math.sin(t * 14 + k)
-              b.setAttribute('transform', `translate(${f1(x)} ${f1(y)}) scale(1 ${fl.toFixed(2)})`)
-              b.setAttribute('opacity', u < 1 ? 1 : 0)
-            }
-          }
-        },
-      },
-      { /* clouds lit from below, drifting on the one clock */
-        depth: .06,
-        live: c => {
-          const Rc = rng(17), cl = []
-          for (let i = 0; i < 12; i++) {
-            const x = -c.m + Rc() * (c.w + 2 * c.m), y = 150 + Rc() * 260, s = .7 + Rc() * 1.1, puffs = []
-            for (let j = 0; j < 6; j++) puffs.push(`<ellipse cx="${f1((j - 2.5) * 52 * s + (Rc() - .5) * 26)}" cy="${f1(-Math.sin(j / 5 * Math.PI) * 22 * s + Rc() * 8)}" rx="${f1((62 + Rc() * 40) * s)}" ry="${f1((18 + Rc() * 12) * s)}"/>`)
-            cl.push(`<g data-x="${f1(x)}" data-y="${f1(y)}" data-v="${(2.5 + Rc() * 4).toFixed(2)}" opacity="${(.22 + Rc() * .2).toFixed(2)}">${puffs.join('')}</g>`)
-          }
-          return `<defs><radialGradient id="${c.uid}c"><stop offset="0" stop-color="#FFE6CF" stop-opacity=".95"/><stop offset=".6" stop-color="#FFD9C0" stop-opacity=".5"/><stop offset="1" stop-color="#FFD0B8" stop-opacity="0"/></radialGradient></defs><g class="cl" fill="url(#${c.uid}c)">${cl.join('')}</g>`
-        },
-        tick(node, t, still, cam, p) {
-          const L = node.__c || (node.__c = [...node.querySelectorAll('g[data-x]')].map(g => ({ g, x: +g.dataset.x, y: +g.dataset.y, v: +g.dataset.v })))
-          const span = node.viewBox.baseVal.width, x0 = node.viewBox.baseVal.x
-          for (const k of L) k.g.setAttribute('transform', `translate(${f1(x0 + ((k.x - x0 + t * k.v) % span + span) % span)} ${k.y})`)
-          if (node.__p !== p) { node.__p = p; node.querySelector('.cl').setAttribute('opacity', (1 - .55 * night(p)).toFixed(3)) }
-        },
-      },
-      { /* the far city: high-rises, the twin towers and the TV tower in the haze; windows light at night */
-        depth: .14,
-        draw: () => {
-          let b = ''
-          for (const s of skyline) b += `<rect x="${f1(s.x)}" y="${f1(600 - s.h - 40)}" width="${f1(s.w)}" height="${f1(s.h + 400)}"/>`
-          return `<g fill="#3A1E52" fill-opacity=".2">${b}</g><g fill="#3A1E52" fill-opacity=".3" stroke="#3A1E52" stroke-opacity=".3">${twinTower(TWIN)}${tvTower(TOWER)}</g>`
-        },
-        live: () => {
-          const Rw = rng(55), d = []
-          for (const s of skyline) for (let k = 0; k < 3; k++) if (Rw() < .7) d.push(`<rect x="${f1(s.x + 6 + Rw() * (s.w - 14))}" y="${f1(600 - s.h - 30 + Rw() * (s.h - 10))}" width="4" height="5"/>`)
-          for (let y = 160; y < 590; y += 14) for (const dx of [-70, 70]) if (Rw() < .8) d.push(`<rect x="${TWIN + dx - 2}" y="${y}" width="4" height="7"/>`)
-          return `<g class="cw" fill="#FFD98A" opacity="0">${d.join('')}</g><circle class="tvb" cx="${TOWER}" cy="210" r="4" fill="#FF5A4A" opacity="0"/><circle class="tvb2" cx="${TWIN - 70}" cy="80" r="3.5" fill="#FF5A4A" opacity="0"/><circle class="tvb2" cx="${TWIN + 70}" cy="80" r="3.5" fill="#FF5A4A" opacity="0"/>`
-        },
-        tick(node, t, still, cam, p) {
-          const S = node.__s || (node.__s = { cw: node.querySelector('.cw'), b: [...node.querySelectorAll('.tvb,.tvb2')] })
-          S.cw.setAttribute('opacity', (.85 * sstep(.35, .8, p)).toFixed(3))
-          /* aircraft-warning lights on the tower tops blink, out of step with each other */
-          S.b.forEach((b, i) => b.setAttribute('opacity', (sstep(.3, .6, p) * ((Math.floor((still ? 0 : t) * .7 + i * .4) % 2) ? .25 : 1)).toFixed(2)))
-        },
-      },
-      { /* the LRT viaduct above the rooftops, and a three-car train on one clock */
-        depth: .35,
-        draw: c => {
-          let piers = ''
-          for (let x = -c.m; x < c.w + c.m; x += 280) piers += `<path d="M${x - 12} 640L${x - 9} 486H${x + 9}L${x + 12} 640Z"/><path d="M${x - 30} 486H${x + 30}L${x + 16} 500H${x - 16}Z"/>`
-          return `<g fill="#4A2A5E" fill-opacity=".42">${piers}<rect x="${-c.m}" y="470" width="${c.w + 2 * c.m}" height="16"/></g><rect x="${-c.m}" y="468" width="${c.w + 2 * c.m}" height="2.5" fill="#FFD9B0" fill-opacity=".35"/>`
-        },
-        live: () => {
-          const car = i => `<g transform="translate(${i * 128} 0)"><path d="M0 0H122V-30Q122 -38 114 -38H8Q0 -38 0 -30Z" fill="#E9E1EE"/><rect x="0" y="-12" width="122" height="5" fill="#2E6FB8"/><g class="tw2" fill="#5A4A70">${[0, 1, 2, 3, 4].map(k => `<rect x="${8 + k * 23}" y="-30" width="17" height="12" rx="2"/>`).join('')}</g></g>`
-          return `<g class="lrt" opacity=".88"><path d="M-14 0H0V-38Q-14 -36 -14 -24Z" fill="#E9E1EE"/>${car(0)}${car(1)}${car(2)}<path d="M384 0H398Q398 -24 384 -38Z" fill="#E9E1EE"/></g>`
-        },
-        tick(node, t, still, cam, p) {
-          const S = node.__s || (node.__s = { g: node.querySelector('.lrt'), w: [...node.querySelectorAll('.tw2')], p: -1 })
-          /* crosses the view left to right every 26 s, 15 s on screen; same clock on every slide */
-          const T = still ? 5.5 : t, ph = (T + 3) % 26, sx = -440 + ph * 170
-          S.g.setAttribute('transform', `translate(${f1(cam.x * .35 + sx)} 468)`)
-          if (S.p !== p) { S.p = p; const n = sstep(.35, .7, p); for (const w of S.w) w.setAttribute('fill', mix('#5A4A70', '#FFE3A0', n)) }
-        },
-      },
-      { /* the shophouse row, the pavement, the kerb and the road */
-        depth: 1,
-        draw: c => {
-          let o = `<defs>${DEFS}</defs>`
-          for (const s of shops) o += shopSVG(s)
-          for (const s of stalls) o += stallSVG(s)
-          /* pavement tiles, the black-and-white kerb, the road */
-          let joints = ''; for (let x = -c.m; x < c.w + c.m; x += 46) joints += `M${x} ${G}V990`
-          let kerb = ''; for (let x = -c.m; x < c.w + c.m; x += 120) kerb += `<rect x="${x}" y="990" width="60" height="14"/>`
-          let dash = ''; for (let x = -c.m; x < c.w + c.m; x += 180) dash += `M${x} 1150h90v6h-90Z`
-          o += `<rect x="${-c.m}" y="${G}" width="${c.w + 2 * c.m}" height="30" fill="#C7A29A"/><path d="${joints}" stroke="rgba(60,30,50,.18)" stroke-width="2"/><rect x="${-c.m}" y="${G}" width="${c.w + 2 * c.m}" height="4" fill="rgba(40,20,40,.25)"/>
-            <rect x="${-c.m}" y="990" width="${c.w + 2 * c.m}" height="14" fill="#F1ECE4"/><g fill="#26202E">${kerb}</g>
-            <rect x="${-c.m}" y="1004" width="${c.w + 2 * c.m}" height="${c.h - 1004}" fill="#4C3F58"/><rect x="${-c.m}" y="1004" width="${c.w + 2 * c.m}" height="10" fill="rgba(0,0,0,.25)"/><path d="${dash}" fill="#EDE3D6" fill-opacity=".6"/>`
-          return o
-        },
-      },
-      { /* lights and life on the street: commuters, the night veil, windows, lightbox signs, lanterns, the neon */
-        depth: 1,
-        live: c => {
-          const u = c.uid
-          let veil = ''
-          for (const s of shops) veil += outline(s)
-          veil += `M${-c.m} ${G}H${c.w + c.m}V${c.h}H${-c.m}Z`
-          let wins = '', arc = '', signs = '', lant = '', glowB = ''
-          for (const s of shops) {
-            for (const w of s.wins || []) if (w.open) {
-              const th = s.kind === 'studio' ? .05 : .22 + ((s.i * 13 + w.cx) % 100) / 100 * .62
-              wins += `<rect class="wn" data-th="${th.toFixed(2)}" x="${f1(w.cx - w.ww / 2 + 3)}" y="${f1(w.y + (w.arch ? w.ww * .3 : 3))}" width="${f1(w.ww - 6)}" height="${f1(w.wh - (w.arch ? w.ww * .3 : 6))}" rx="3" fill="${s.kind === 'studio' ? '#FFE2A6' : '#FFD58A'}" opacity="0"/>`
-            }
-            for (const o of s.opens) arc += `<rect x="${f1(o.a)}" y="${AR + 40}" width="${f1(o.b - o.a)}" height="${G - AR - 40}" fill="url(#${u}ag)"/>`
-            if (s.name) {
-              const cx = s.x + s.w / 2, [bc, ink] = s.board, fs = s.kind === 'aiman' || s.kind === 'kopi' ? 32 : 27
-              glowB += `<rect x="${f1(s.x + 6)}" y="${SB0 - 16}" width="${f1(s.w - 12)}" height="${SB1 - SB0 + 32}" rx="18" fill="${bc}" filter="url(#${u}sb)"/>`
-              signs += `<g><rect class="lb" x="${f1(s.x + 16)}" y="${SB0}" width="${f1(s.w - 32)}" height="${SB1 - SB0}" fill="#FFF6DC" opacity="0"/>`
-                + (s.kind === 'aiman' ? `<path d="M${f1(cx - 150)} ${SB1 - 12}a13 13 0 0 1 26 0h7v2h-33z" fill="#FFFFFF"/><circle cx="${f1(cx - 137)}" cy="${SB1 - 19}" r="3" fill="#C8362B"/>` : '')
-                + `<text x="${f1(cx + (s.kind === 'aiman' ? 18 : 0))}" y="${SB1 - 13}" text-anchor="middle" font-family="${FONT}" font-weight="800" font-size="${fs}" letter-spacing="1.5" fill="${ink}">${s.name.replace('&', '&amp;')}</text></g>`
-            }
-            if (s.lant && !s.market) for (const o of s.opens) {
-              const lx = o.m, ly = AR + 14
-              lant += `<g class="ln" data-k="${(lx % 7).toFixed(2)}" transform="translate(${f1(lx)} ${ly})"><path d="M0 0V26" stroke="#2A1E2E" stroke-width="2"/><circle class="lng" cy="48" r="44" fill="url(#${u}lg)" opacity="0"/><rect x="-9" y="24" width="18" height="6" rx="2" fill="#E2B456"/><ellipse cy="48" rx="19" ry="21" fill="#D8322A"/><path d="M-12 34Q0 48 -12 62M12 34Q0 48 12 62M0 27V69" stroke="#9E1E1E" stroke-width="2" fill="none"/><rect x="-9" y="66" width="18" height="6" rx="2" fill="#E2B456"/><path d="M0 72V86" stroke="#E2B456" stroke-width="3"/></g>`
-            }
-          }
-          /* the studio upstairs: a figure at a desk with a phone propped up, in the lit window */
-          const st = shops.find(s => s.kind === 'studio'), sw = st.wins.filter(w => w.open && w.f === 1)
-          const studio = sw.map((w, k) => `<g transform="translate(${f1(w.cx)} ${w.y + w.wh})" opacity=".92"><rect x="${-w.ww / 2 + 4}" y="-26" width="${w.ww - 8}" height="6" fill="#4A2E3A"/>${k === 0 ? `<circle cx="-6" cy="-58" r="10" fill="#3A2436"/><rect x="-18" y="-48" width="24" height="24" rx="8" fill="#3A2436"/><rect class="sp" x="8" y="-52" width="12" height="22" rx="3" fill="#BFE6FF"/>` : `<rect x="-14" y="-50" width="12" height="22" rx="3" fill="#BFE6FF" class="sp"/><rect x="2" y="-46" width="12" height="18" rx="3" fill="#FFD23F" class="sp"/>`}</g>`).join('')
-          /* bulb strings zig-zag over the night market stalls */
-          let bulbs = '', bl = ''
-          for (let k = 0; k < stalls.length - 1; k++) {
-            const a = stalls[k], b = stalls[k + 1], x1 = a.x + a.w / 2, x2 = b.x + b.w / 2
-            bl += `M${f1(x1)} 760Q${f1((x1 + x2) / 2)} 800 ${f1(x2)} 760`
-            for (let q = 0; q < 6; q++) { const tq = (q + .5) / 6, bx = x1 + (x2 - x1) * tq, by = 760 + 80 * tq * (1 - tq); bulbs += `<circle cx="${f1(bx)}" cy="${f1(by + 6)}" r="5" class="bb" data-k="${k * 6 + q}"/>` }
-          }
-          for (const s of stalls) bl += `M${f1(s.x + s.w / 2)} 760V766`
-          let crowd = ''
-          { const Rq = rng(9); for (let x = 9300; x < W + 400; x += 70 + Rq() * 60) { const h = 70 + Rq() * 30, cc = SHIRTS[Math.floor(Rq() * SHIRTS.length)]; crowd += `<g transform="translate(${f1(x)} ${G + 22})"><rect x="-13" y="${f1(-h + 14)}" width="26" height="${f1(h - 34)}" rx="11" fill="${cc}"/><circle cy="${f1(-h + 2)}" r="10" fill="#5E3A26"/><path d="M-5 -22V0M5 -22V0" stroke="#2A2236" stroke-width="8" stroke-linecap="round"/>${Rq() < .4 ? `<rect class="cph" x="8" y="${f1(-h + 4)}" width="7" height="11" rx="2" fill="#CFE9FF"/>` : ''}</g>` } }
-          const smoke = stalls.filter(s => s.smoke).map(s => `<g class="smk" transform="translate(${f1(s.x + s.w * .3)} ${G - 80})">${[0, 1, 2, 3, 4, 5].map(k => `<circle data-k="${k}" r="8"/>`).join('')}</g>`).join('')
-          const walkers = Array.from({ length: WALK }, (_, k) => walkerSVG(k, u)).join('')
-          return `<defs>
-              <radialGradient id="${u}ag" cx=".5" cy=".75" r=".8"><stop offset="0" stop-color="#FFC66A" stop-opacity=".95"/><stop offset=".55" stop-color="#FFB050" stop-opacity=".45"/><stop offset="1" stop-color="#FF9A40" stop-opacity="0"/></radialGradient>
-              <radialGradient id="${u}lg"><stop offset="0" stop-color="#FF6A4A" stop-opacity=".75"/><stop offset=".4" stop-color="#FF4A3A" stop-opacity=".25"/><stop offset="1" stop-color="#FF3A2A" stop-opacity="0"/></radialGradient>
-              <radialGradient id="${u}phg"><stop offset="0" stop-color="#CFE9FF" stop-opacity=".9"/><stop offset="1" stop-color="#9FD0FF" stop-opacity="0"/></radialGradient>
-              <radialGradient id="${u}ng" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF7A3A" stop-opacity=".5"/><stop offset=".5" stop-color="#FF6A2A" stop-opacity=".16"/><stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/></radialGradient>
-              <radialGradient id="${u}bg"><stop offset="0" stop-color="#FFE08A" stop-opacity=".7"/><stop offset="1" stop-color="#FFC04A" stop-opacity="0"/></radialGradient>
-              <filter id="${u}sb" x="-20%" y="-150%" width="140%" height="400%"><feGaussianBlur stdDeviation="14"/></filter>
-            </defs>
-            <g class="walkers">${walkers}</g>
-            <g class="crowd">${crowd}</g>
-            <path class="warm" d="${veil}" fill="#FFB27A" style="mix-blend-mode:multiply" opacity="0"/>
-            <path class="veil" d="${veil}" fill="#40367E" style="mix-blend-mode:multiply" opacity="0"/>
-            <g class="arc" style="mix-blend-mode:screen" opacity="0">${arc}</g>
-            <g class="wins">${wins}</g>
-            <g class="glowb" opacity="0">${glowB}</g>
-            <g class="signs">${signs}</g>
-            ${studio}
-            <g class="lants">${lant}</g>
-            <g class="mkt"><path d="${bl}" stroke="#2A1E2E" stroke-width="2" fill="none"/><g class="bbs" fill="#FFE6A0">${bulbs}</g><g class="bbg" opacity="0">${stalls.map(s => `<ellipse cx="${f1(s.x + s.w / 2)}" cy="${G - 60}" rx="${f1(s.w * .8)}" ry="90" fill="url(#${u}bg)"/>`).join('')}</g>${smoke}</g>
-            ${boardSVG()}
-            <g class="cy-ps-neon-pano"><ellipse cx="${NEON.cx}" cy="${NEON.cy}" rx="900" ry="330" fill="url(#${u}ng)" opacity=".55"/><ellipse cx="${NEON.cx}" cy="${G + 30}" rx="760" ry="60" fill="url(#${u}ng)" opacity=".8"/>${neon(u, 1)}</g>`
-        },
-        tick(node, t, still, cam, p) {
-          const S = node.__s || (node.__s = {
-            p: -1, wk: [...node.querySelectorAll('.wk')].map(g => ({ g, k: +g.dataset.k, l1: g.querySelector('.l1'), l2: g.querySelector('.l2'), phg: g.querySelector('.phg') })),
-            veil: node.querySelector('.veil'), warm: node.querySelector('.warm'), arc: node.querySelector('.arc'), wn: [...node.querySelectorAll('.wn')], lb: [...node.querySelectorAll('.lb')], glowb: node.querySelector('.glowb'),
-            ln: [...node.querySelectorAll('.ln')].map(g => ({ g, k: +g.dataset.k, tr: g.getAttribute('transform'), lng: g.querySelector('.lng') })), bbg: node.querySelector('.bbg'), bb: [...node.querySelectorAll('.bb')],
-            smk: [...node.querySelectorAll('.smk circle')], neon: node.querySelector('.cy-ps-neon-pano .cy-ps-neon'), centred: false,
-            word: [...node.querySelectorAll('.cy-ps-neon-pano .cy-ps-neon-word tspan')], crowd: node.querySelector('.crowd'),
-          })
-          if (!S.centred && document.fonts?.status === 'loaded') S.centred = centreNeon(S.neon)
-          if (S.p !== p) {
-            S.p = p
-            const n = night(p), L = lit(p)
-            S.veil.setAttribute('opacity', (.74 * n).toFixed(3))
-            S.warm.setAttribute('opacity', (.34 * (1 - sstep(0, .42, p))).toFixed(3))
-            S.arc.setAttribute('opacity', (.3 + .7 * sstep(.15, .65, p)).toFixed(3))
-            for (const w of S.wn) w.setAttribute('opacity', p > +w.dataset.th ? '.95' : '0')
-            for (const b of S.lb) b.setAttribute('opacity', (.2 * L).toFixed(3))
-            S.glowb.setAttribute('opacity', (.85 * L).toFixed(3))
-            S.bbg.setAttribute('opacity', (.9 * sstep(.6, .95, p)).toFixed(3))
-            for (const w of S.wk) w.phg.setAttribute('opacity', (.25 + .75 * n).toFixed(2))
-            S.crowd.setAttribute('opacity', (.2 + .8 * sstep(.75, .95, p)).toFixed(2))
-          }
-          const T = still ? 14 : t
-          /* commuters walk along the five-foot way in screen space (one clock, every slide); more come out at night */
-          const many = 5 + Math.round(7 * sstep(.55, .72, p))
-          for (const w of S.wk) {
-            const k = w.k, dir = k % 3 === 1 ? -1 : 1, v = 38 + (k * 17) % 26, span = 2300
-            const sx = dir > 0 ? ((k * 433 + T * v) % span) - 190 : span - 190 - ((k * 433 + T * v) % span)
-            const ph = T * v / 9 + k
-            const sw = Math.sin(ph) * 17
-            w.g.setAttribute('transform', `translate(${f1(cam.x + sx)} ${G - 4 - (k % 2) * 3}) scale(${dir} 1)`)
-            w.g.setAttribute('opacity', k < many ? 1 : 0)
-            w.l1.setAttribute('transform', `rotate(${f1(sw)} 0 -40)`); w.l2.setAttribute('transform', `rotate(${f1(-sw)} 0 -40)`)
-          }
-          for (const l of S.ln) { l.g.setAttribute('transform', `${l.tr} rotate(${f1(Math.sin(T * 1.3 + l.k) * 2.6)})`); l.lng.setAttribute('opacity', (lit(p) * (.85 + .15 * Math.sin(T * 9 + l.k * 3))).toFixed(2)) }
-          if (p > .6) for (const b of S.bb) b.setAttribute('fill-opacity', (.65 + .35 * Math.abs(Math.sin(T * .9 + +b.dataset.k * .7))).toFixed(2))
-          for (const c of S.smk) {   /* satay smoke: each puff grows, drifts and thins as it rises */
-            const f = ((T * .22 + +c.dataset.k / 6) % 1 + 1) % 1
-            c.setAttribute('cx', f1(f * 50 + Math.sin(f * 5 + +c.dataset.k) * 8)); c.setAttribute('cy', f1(-f * 150)); c.setAttribute('r', f1(8 + f * 26))
-            c.setAttribute('fill', '#F4EEF6'); c.setAttribute('opacity', (.42 * Math.pow(1 - f, 1.4) * Math.min(1, f * 6)).toFixed(3))
-          }
-          /* the neon at rest: a faint buzz; the "b" drops out for a double blink every 17 s */
-          const ph = T % 17
-          S.word.forEach((sp, i) => {
-            let v = 1 - .04 * (.5 + .5 * Math.sin(T * 47 + i * 2.1))
-            if (i === 6 && ((ph > 11 && ph < 11.06) || (ph > 11.14 && ph < 11.19))) v = .08
-            sp.setAttribute('fill-opacity', v.toFixed(2))
-          })
-        },
-      },
-      { /* the road: a motorbike rider in a yellow raincoat passes every 19 s */
-        depth: 1.1,
-        live: () => `<g class="rider">
-            <circle cx="-34" cy="-16" r="16" fill="#1E1826"/><circle cx="-34" cy="-16" r="6" fill="#8A8496"/><circle cx="40" cy="-16" r="16" fill="#1E1826"/><circle cx="40" cy="-16" r="6" fill="#8A8496"/>
-            <path d="M-52 -26Q-40 -50 -10 -48H22L48 -34L52 -24H-50Z" fill="#C8362B"/><path d="M22 -48L44 -70" stroke="#26202E" stroke-width="5" stroke-linecap="round"/><rect x="38" y="-76" width="14" height="6" rx="3" fill="#26202E"/>
-            <circle cx="50" cy="-50" r="5" fill="#FFF2C0" class="hl"/>
-            <path d="M-26 -50Q-30 -96 -4 -104Q18 -104 20 -84L30 -62L8 -54Z" fill="#F7C531"/><path d="M-20 -52Q-22 -78 -6 -88" stroke="#E0A91E" stroke-width="3" fill="none"/>
-            <path d="M8 -86L38 -70" stroke="#F7C531" stroke-width="10" stroke-linecap="round"/>
-            <circle cx="-2" cy="-114" r="15" fill="#F7C531"/><path d="M4 -122a14 14 0 0 1 12 12h-12z" fill="#2A3A5A"/>
-            <path d="M-18 -50L-2 -30L8 -30" stroke="#2A2236" stroke-width="10" fill="none" stroke-linecap="round"/>
-            <path class="tail" d="M-26 -90Q-48 -86 -60 -76" stroke="#F7C531" stroke-width="7" fill="none" stroke-linecap="round"/>
-          </g><ellipse class="beam" cx="0" cy="0" rx="160" ry="16" fill="#FFF2C0" opacity="0"/>`,
-        tick(node, t, still, cam, p) {
-          const S = node.__s || (node.__s = { g: node.querySelector('.rider'), tail: node.querySelector('.tail'), beam: node.querySelector('.beam') })
-          const T = still ? 9.2 : t, ph = (T + 2) % 19, sx = -220 + ph * 300
-          const bob = Math.sin(T * 11) * 1.2
-          S.g.setAttribute('transform', `translate(${f1(cam.x * 1.1 + sx)} ${f1(1072 + bob)})`)
-          S.tail.setAttribute('d', `M-26 -90Q-48 ${f1(-86 + Math.sin(T * 13) * 4)} -62 ${f1(-74 + Math.sin(T * 17) * 5)}`)
-          S.beam.setAttribute('transform', `translate(${f1(cam.x * 1.1 + sx + 200)} 1074)`)
-          S.beam.setAttribute('opacity', (.35 * sstep(.4, .8, p)).toFixed(2))
-        },
-      },
-    ],
-  })
-
-  /* config after load (before Deck.start, e.g. from a slide script): the word and the special shop names */
-  function config(o = {}) {
-    Object.assign(CFG, o)
-    if (o.word) NEON.word = o.word
-    for (const s of shops) { if (s.kind === 'aiman' && o.hero) s.name = o.hero; if (s.kind === 'kopi' && o.kopi) s.name = o.kopi }
-  }
-  window.Street = (window.Pack ||= {})["pan-street"] = { W, STOPS, NEON, neon, centreNeon, boardSVG, config, sky: p => ramp(SKY, p), night, lit }
 })()
 ;
 </script>
@@ -11421,336 +10165,6 @@ html.print #s16 .rv-swarm-glow{transition:none}
     }
     g.globalAlpha = 1
   }
-})()
-;
-</script>
-<script>
-/* lib/zz-laundry.js */
-;/* Laundry day, block 2xx · one long painted HDB laundry façade for Pack.pan (lib/10-pan.js).
-   The camera walks along the kitchen side of three blocks while the day moves on:
-     Saturday morning blue (s0–s2) → noon cyan (s3–s5) → grey-violet rain, washing pulled in (s6, still) →
-     after-rain gold (s7–s9) → sunset (s10) → dusk teal with lit kitchens (s11–s12).
-   Every layer takes its colour from the hour at the x the camera centres on, so a block's paint warms, greys and
-   darkens with the sky behind it. Slides join with BLK.stop('sN') (stop k = k × STOP px at depth 1).
-   Planes, back to front:
-     .00 sky       the sun's arc, a still drizzle on the rain stop, a few swifts
-     .10 clouds    puffs by day, a heavy bank at the rain stop, gold-lit at the end
-     .30 far       point blocks of the next estate, seen only through the gaps between blocks
-     .55 viaduct   the MRT viaduct, rain trees and the ground; a train glides through the gaps every 29 s
-     1.0 façade    blocks 214 · 215 · 216: kitchen windows, aircon ledges, bamboo poles, the day's washing; sunbirds,
-                   a peg that slips, a cat on the parapet, an uncle with his kopi, kitchens that light at dusk */
-;(() => {
-  const VW = 1920, STOP = 1000, NS = 13
-  const W = STOP * (NS - 1) + VW, TRAVEL = W - VW
-  const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x
-  const sstep = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t) }
-  const rng = a => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 }
-  const f1 = v => (+v).toFixed(1)
-  const hx = s => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16))
-  const toHex = c => '#' + c.map(v => Math.round(clamp(v, 0, 255)).toString(16).padStart(2, '0')).join('')
-  const mix = (a, b, t) => { const A = hx(a), B = hx(b); return toHex(A.map((v, i) => v + (B[i] - v) * t)) }
-
-  /* the hour, keyed by journey progress p (stop k at p = k / 12)
-       p     sky top    sky mid    horizon    light on walls, k (how much)   */
-  const J = [
-    [0.00, '#4E9FDF', '#8DCBF1', '#DDF1F2', '#FFF0D2', .10],
-    [0.17, '#3C9BE0', '#7CC7F0', '#D3EEF4', '#FFF8E6', .06],
-    [0.30, '#1C9DD0', '#5BC8E4', '#C4EFEC', '#FFFFFF', .05],
-    [0.42, '#1FA3D4', '#62CDE6', '#C9F1EC', '#FFFFFF', .05],
-    [0.465, '#5D7EA4', '#8F9DB6', '#B8BAC6', '#8F8CA8', .30],
-    [0.50, '#5B5880', '#7E7A9D', '#A49EB4', '#77738F', .42],
-    [0.535, '#6A6690', '#988BA6', '#C2ABA8', '#A496AE', .28],
-    [0.58, '#6E80BC', '#D9A786', '#F3CB92', '#FFD49A', .18],
-    [0.70, '#6A82BE', '#E3AC78', '#F8D596', '#FFCB86', .22],
-    [0.80, '#5F6CAE', '#DE9478', '#F6BC84', '#FFB078', .28],
-    [0.87, '#3B5E8E', '#B98384', '#F2A57C', '#B98E98', .34],
-    [0.92, '#1C586A', '#357F84', '#D9967A', '#2C4C5C', .50],
-    [1.00, '#123F50', '#1E5C66', '#4E8582', '#1D3B4A', .60],
-  ]
-  const hour = p => {
-    let i = 0
-    while (i < J.length - 2 && p > J[i + 1][0]) i++
-    const a = J[i], b = J[i + 1], t = clamp((p - a[0]) / (b[0] - a[0]))
-    return { top: mix(a[1], b[1], t), mid: mix(a[2], b[2], t), hor: mix(a[3], b[3], t), light: mix(a[4], b[4], t), k: a[5] + (b[5] - a[5]) * t }
-  }
-  const pAt = (x, d) => clamp((x - VW / 2) / (d * TRAVEL))
-  const rainAt = p => sstep(.44, .49, p) * (1 - sstep(.51, .56, p))
-  const duskAt = p => sstep(.84, .93, p)
-  /* the washing comes in a little before the rain and goes out again after it, so the whole rain stop has bare poles */
-  const inAt = p => sstep(.39, .45, p) * (1 - sstep(.55, .61, p))
-  /* paint under the hour: lit by the day, greyed by rain, dimmed at dusk */
-  const lit = (base, x, d = 1, extra = 0) => { const h = hour(pAt(x, d)); return mix(base, h.light, clamp(h.k + extra)) }
-
-  /* ---------- the blocks ---------- */
-  const ROOF = 318, FL0 = 352, FH = 176, BAY = 236
-  const BLOCKS = [
-    { num: '214', x0: -520, x1: 4660, wall: '#EBC25E', band: '#77893A', trim: '#FBF3DD', deep: '#B98F2E' },   /* sunbird yellow, olive bands */
-    { num: '215', x0: 5160, x1: 9360, wall: '#7FC1B3', band: '#2F7468', trim: '#F2FAF6', deep: '#4E9384' },   /* mint, deep teal */
-    { num: '216', x0: 9860, x1: W + 520, wall: '#E99B76', band: '#A9493A', trim: '#FFF1E6', deep: '#C46E50' },  /* terracotta */
-  ]
-  const GAPS = BLOCKS.slice(1).map((b, i) => [BLOCKS[i].x1, b.x0])
-  const LAUNDRY = ['#FFFFFF', '#F4F1E8', '#E2574A', '#3A6DB5', '#F2C94C', '#5FAE8A', '#F29BB0', '#7E62B8', '#2B3654', '#FF9940', '#B33024', '#9BD3F0']
-
-  /* one deterministic list of bays shared by draw and live */
-  const bays = []
-  for (const b of BLOCKS) {
-    const R = rng(+b.num * 31)
-    for (let x = b.x0 + 70, i = 0; x + BAY <= b.x1 - 50; x += BAY, i++) for (let f = 0; f < 6; f++) bays.push({ b, x, f, i, y: FL0 + f * FH, s: R() })
-  }
-
-  /* clothes, drawn hanging from a pole at (x, y); s = seed in 0..1 */
-  const peg = (x, y) => `<rect x="${f1(x - 2.4)}" y="${f1(y - 6)}" width="4.8" height="13" rx="1.6" fill="#C9A06A" stroke="#8A6A3E" stroke-width=".8"/>`
-  function cloth(kind, x, y, col, R) {
-    const dk = mix(col, '#1E2430', .22), sh = `fill="#0B1420" opacity=".13"`
-    if (kind === 0) { /* T-shirt, the pole through its sleeves */
-      const d = `M${x - 30} ${y}L${x - 46} ${y + 4}L${x - 44} ${y + 20}L${x - 29} ${y + 18}L${x - 28} ${y + 64}Q${x} ${y + 68} ${x + 28} ${y + 64}L${x + 29} ${y + 18}L${x + 44} ${y + 20}L${x + 46} ${y + 4}L${x + 30} ${y}Q${x} ${y + 12} ${x - 30} ${y}Z`
-      return `<path d="${d}" transform="translate(5 6)" ${sh}/><path d="${d}" fill="${col}"/><path d="M${x - 9} ${y + 3}Q${x} ${y + 12} ${x + 9} ${y + 3}" fill="none" stroke="${dk}" stroke-width="2"/>`
-    }
-    if (kind === 1) { /* towel folded over, a woven hem */
-      const w = 50 + R() * 22, h = 62 + R() * 26
-      return `<rect x="${f1(x - w / 2 + 5)}" y="${f1(y + 6)}" width="${f1(w)}" height="${f1(h)}" ${sh}/><rect x="${f1(x - w / 2)}" y="${y}" width="${f1(w)}" height="${f1(h)}" rx="2" fill="${col}"/><rect x="${f1(x - w / 2)}" y="${f1(y + h - 14)}" width="${f1(w)}" height="4" fill="${dk}"/><rect x="${f1(x - w / 2)}" y="${f1(y + h - 8)}" width="${f1(w)}" height="2" fill="${dk}"/>${peg(x - w / 2 + 6, y)}${peg(x + w / 2 - 6, y)}`
-    }
-    if (kind === 2) { /* shorts */
-      const d = `M${x - 24} ${y}H${x + 24}L${x + 28} ${y + 46}H${x + 4}L${x} ${y + 20}L${x - 4} ${y + 46}H${x - 28}Z`
-      return `<path d="${d}" transform="translate(5 6)" ${sh}/><path d="${d}" fill="${col}"/><rect x="${x - 24}" y="${y}" width="48" height="6" fill="${dk}"/>${peg(x - 18, y)}${peg(x + 18, y)}`
-    }
-    if (kind === 3) { /* a pair of socks */
-      const s = (sx, c) => `<path d="M${sx - 5} ${y}h10v30q0 6 6 7l8 1q4 1 4 6v2h-18q-10 0-10-10Z" fill="${c}"/>${peg(sx, y)}`
-      return s(x - 16, col) + s(x + 10, col)
-    }
-    if (kind === 4) { /* a batik sarong, long, with dots */
-      const w = 62, h = 118, dots = []
-      for (let k = 0; k < 9; k++) dots.push(`<circle cx="${f1(x - w / 2 + 10 + (k % 3) * 21)}" cy="${f1(y + 18 + Math.floor(k / 3) * 34)}" r="6" fill="none" stroke="${mix(col, '#FFFFFF', .55)}" stroke-width="2"/>`)
-      return `<rect x="${x - w / 2 + 5}" y="${y + 6}" width="${w}" height="${h}" ${sh}/><rect x="${x - w / 2}" y="${y}" width="${w}" height="${h}" fill="${col}"/>${dots.join('')}<rect x="${x - w / 2}" y="${y + h - 10}" width="${w}" height="10" fill="${dk}"/>${peg(x - w / 2 + 6, y)}${peg(x + w / 2 - 6, y)}`
-    }
-    /* 5: a school shirt, white with a pocket and a badge */
-    const d = `M${x - 30} ${y}L${x - 44} ${y + 4}L${x - 42} ${y + 24}L${x - 28} ${y + 20}L${x - 28} ${y + 78}H${x + 28}L${x + 28} ${y + 20}L${x + 42} ${y + 24}L${x + 44} ${y + 4}L${x + 30} ${y}L${x + 6} ${y + 14}H${x - 6}Z`
-    return `<path d="${d}" transform="translate(5 6)" ${sh}/><path d="${d}" fill="#FBFBF7"/><path d="M${x} ${y + 14}V${y + 78}" stroke="#D9DCE4" stroke-width="2"/><rect x="${x + 9}" y="${y + 30}" width="12" height="12" fill="none" stroke="#C9CDD8" stroke-width="1.6"/><circle cx="${x + 15}" cy="${y + 26}" r="3.5" fill="${col}"/>`
-  }
-
-  /* ---------- sky ---------- */
-  const sky = p => { const h = hour(p); return `linear-gradient(180deg,${h.top} 0%,${h.mid} 52%,${h.hor} 86%,${h.hor} 100%)` }
-
-  const planes = [
-    { /* the sun's arc, a still drizzle at the rain stop, a few swifts */
-      depth: 0,
-      live: c => {
-        const R = rng(5), rain = []
-        for (let i = 0; i < 160; i++) { const x = R() * 1960 - 20, y = R() * 1000, l = 18 + R() * 26; rain.push(`M${f1(x)} ${f1(y)}l${f1(-l * .18)} ${f1(l)}`) }
-        return `<defs><radialGradient id="${c.uid}s"><stop offset="0" stop-color="#FFF8E2" stop-opacity=".95"/><stop offset=".14" stop-color="#FFE9B0" stop-opacity=".55"/><stop offset=".5" stop-color="#FFE2A0" stop-opacity=".12"/><stop offset="1" stop-color="#FFE2A0" stop-opacity="0"/></radialGradient></defs>
-          <g class="sun"><circle r="360" fill="url(#${c.uid}s)"/><circle class="disc" r="46" fill="#FFF6DC"/></g>
-          <path class="rain" d="${rain.join('')}" stroke="#E8E6F4" stroke-width="1.6" stroke-linecap="round" opacity="0"/>
-          <g class="swifts" fill="none" stroke="#1E2A3A" stroke-width="2.4" stroke-linecap="round">${[0, 1, 2].map(k => `<path data-k="${k}" d="M-9 0q5-4 9 0q4-4 9 0"/>`).join('')}</g>`
-      },
-      tick(node, t, still, cam, p, v) {
-        const S = node.__s || (node.__s = { sun: node.querySelector('.sun'), disc: node.querySelector('.disc'), rain: node.querySelector('.rain'), sw: [...node.querySelectorAll('.swifts path')], p: -1 })
-        if (S.p !== p) {
-          S.p = p
-          /* morning high right, noon overhead and out of frame, then down the right side toward the roofline */
-          const a = clamp(p / .86), sx = 1560 + 200 * Math.sin(a * Math.PI * .5), sy = p < .42 ? 150 - 90 * sstep(0, .35, p) : 60 + 300 * sstep(.55, .86, p)
-          S.sun.setAttribute('transform', `translate(${f1(sx)} ${f1(sy)})`)
-          S.sun.setAttribute('opacity', ((1 - rainAt(p) * .95) * (1 - sstep(.86, .92, p))).toFixed(3))
-          S.disc.setAttribute('fill', mix('#FFF6DC', '#FFC27A', sstep(.6, .86, p)))
-          S.rain.setAttribute('opacity', (rainAt(p) * .38).toFixed(3))
-        }
-        const quiet = v?.el?.id === 's6' || p > .9
-        for (const s of S.sw) {   /* three swifts wheel high, once every 31 s, never on the rain stop */
-          const k = +s.dataset.k, u = still || quiet ? -1 : ((t + k * .5) % 31) / 9
-          if (u < 0 || u > 1) { s.setAttribute('opacity', 0); continue }
-          s.setAttribute('opacity', (Math.sin(Math.PI * u) * .7).toFixed(2))
-          s.setAttribute('transform', `translate(${f1(2000 - 2300 * u + k * 40)} ${f1(250 - 120 * u + 30 * Math.sin(u * 9 + k))}) scale(${(1 + .25 * Math.sin(t * 18 + k)).toFixed(2)} 1)`)
-        }
-      },
-    },
-    { /* clouds: puffs by day, a heavy bank at the rain stop, gold-lit late */
-      depth: .1,
-      live: c => {
-        const R = rng(17), cl = [], bank = []
-        for (let i = 0; i < 14; i++) {
-          const x = -c.m + R() * (c.w + 2 * c.m), y = 150 + R() * 150, s = .6 + R() * .8, puffs = []
-          for (let j = 0; j < 5; j++) puffs.push(`<ellipse cx="${f1((j - 2) * 54 * s)}" cy="${f1(-Math.sin(j / 4 * Math.PI) * 30 * s + R() * 8)}" rx="${f1((58 + R() * 40) * s)}" ry="${f1((28 + R() * 14) * s)}"/>`)
-          cl.push(`<g data-x="${f1(x)}" data-y="${f1(y)}" data-v="${(3 + R() * 4).toFixed(2)}" opacity="${(.5 + R() * .3).toFixed(2)}">${puffs.join('')}</g>`)
-        }
-        for (let x = -c.m; x < c.w + c.m; x += 90) bank.push(`<ellipse cx="${x}" cy="${f1(40 + R() * 70)}" rx="${f1(120 + R() * 60)}" ry="${f1(70 + R() * 50)}"/>`)
-        return `<defs><radialGradient id="${c.uid}c"><stop class="c0" offset="0" stop-color="#fff" stop-opacity=".95"/><stop class="c1" offset=".7" stop-color="#fff" stop-opacity=".6"/><stop class="c2" offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
-          <g class="bank" fill="#6E6A8C" opacity="0">${bank.join('')}</g><g class="puffs" fill="url(#${c.uid}c)">${cl.join('')}</g>`
-      },
-      tick(node, t, still, cam, p) {
-        const L = node.__c || (node.__c = { g: [...node.querySelectorAll('g[data-x]')].map(g => ({ g, x: +g.dataset.x, y: +g.dataset.y, v: +g.dataset.v })), st: [...node.querySelectorAll('stop')], bank: node.querySelector('.bank'), puffs: node.querySelector('.puffs'), p: -1 })
-        if (L.p !== p) {
-          L.p = p
-          const h = hour(p), r = rainAt(p), col = r > .2 ? mix('#FFFFFF', '#A7A3BC', r) : p > .56 ? mix('#FFFFFF', '#FFD9B0', sstep(.56, .8, p)) : '#FFFFFF'
-          for (const s of L.st) s.setAttribute('stop-color', p > .9 ? mix(col, h.mid, .6) : col)
-          L.bank.setAttribute('opacity', (r * .85).toFixed(3))
-          L.puffs.setAttribute('opacity', (1 - .5 * sstep(.88, 1, p)).toFixed(2))
-        }
-        const span = node.viewBox.baseVal.width, x0 = node.viewBox.baseVal.x, tt = still ? 14 : t
-        for (const k of L.g) k.g.setAttribute('transform', `translate(${f1(x0 + ((k.x - x0 + tt * k.v) % span + span) % span)} ${k.y})`)
-      },
-    },
-    { /* the next estate, only seen through the gaps */
-      depth: .3,
-      draw: c => {
-        const R = rng(8), out = []
-        for (let x = -c.m; x < c.w + c.m;) {
-          const w = 90 + R() * 80, top = 380 + R() * 200, h = hour(pAt(x, c.depth)), col = mix(mix(h.hor, h.top, .35), '#203040', .18)
-          out.push(`<path d="M${f1(x)} 1340V${f1(top + 10)}h${f1(w * .3)}v-12h${f1(w * .3)}v12h${f1(w * .4)}V1340Z" fill="${col}"/>`)
-          for (let yy = top + 26; yy < 980; yy += 22) out.push(`<rect x="${f1(x + 8)}" y="${f1(yy)}" width="${f1(w - 16)}" height="4" fill="${mix(col, '#FFFFFF', .14)}"/>`)
-          x += w + 30 + R() * 110
-        }
-        return out.join('')
-      },
-    },
-    { /* the MRT viaduct, rain trees and the ground between the blocks; a train glides through */
-      depth: .55,
-      draw: c => {
-        const out = [], y = 792
-        for (let x = -c.m; x < c.w + c.m; x += 200) {
-          const h = hour(pAt(x, c.depth)), g = mix(mix('#6E9A6A', h.hor, .25), '#1F3340', duskAt(pAt(x, c.depth)) * .55), con = mix(mix('#D6D2C6', h.hor, .3), '#2A3B48', duskAt(pAt(x, c.depth)) * .6)
-          out.push(`<rect x="${x}" y="940" width="201" height="400" fill="${g}"/>`)
-          out.push(`<rect x="${x}" y="${y}" width="201" height="22" fill="${con}"/><rect x="${x}" y="${y + 22}" width="201" height="5" fill="#000" opacity=".16"/>`)
-          if ((x / 200) % 2 === 0) out.push(`<rect x="${x + 88}" y="${y + 27}" width="24" height="${940 - y - 27}" fill="${con}"/><path d="M${x + 70} ${y + 27}h60l-12 14h-36z" fill="${con}"/>`)
-        }
-        const R = rng(33)
-        for (let x = -c.m; x < c.w + c.m; x += 120 + R() * 160) {
-          const h = hour(pAt(x, c.depth)), col = mix(mix('#4F8A55', h.hor, .18), '#14303A', duskAt(pAt(x, c.depth)) * .6), s = .7 + R() * .5
-          out.push(`<g fill="${col}"><rect x="${f1(x - 5)}" y="${f1(940 - 70 * s)}" width="10" height="${f1(72 * s)}"/>${[[0, -96, 50], [-46, -80, 38], [48, -82, 40], [-18, -118, 36], [22, -116, 38]].map(([a, b, r]) => `<circle cx="${f1(x + a * s)}" cy="${f1(950 + b * s)}" r="${f1(r * s)}"/>`).join('')}</g>`)
-        }
-        return out.join('')
-      },
-      live: () => {
-        const car = dx => `<g transform="translate(${dx} 0)"><path d="M8 0h128q10 0 12 10v24H-4V10q2-10 12-10z" fill="#E9EEF0"/><rect x="-4" y="22" width="152" height="5" fill="#5E7A3A"/><rect x="-4" y="27" width="152" height="5" fill="#B33024" opacity=".85"/>${[10, 40, 70, 100].map(x => `<rect class="w" x="${x}" y="6" width="22" height="12" rx="2" fill="#2E4756"/>`).join('')}</g>`
-        return `<g class="train" opacity="0">${car(0)}${car(154)}${car(308)}<circle cx="460" cy="24" r="3.5" fill="#FFF6D6"/></g>`
-      },
-      tick(node, t, still, cam, p, v) {
-        const tr = node.__t || (node.__t = { g: node.querySelector('.train'), w: [...node.querySelectorAll('.train .w')], p: -1 })
-        if (tr.p !== p) { tr.p = p; const d = duskAt(p); for (const w of tr.w) w.setAttribute('fill', mix('#2E4756', '#FFE6A8', d)) }
-        const quiet = v?.el?.id === 's6'
-        /* relative to the camera, so every stop sees it once every 29 s (print: mid-frame) */
-        const per = 29, sp = 170, tt = still ? 8.8 : t, ph = (tt % per) * sp - 700
-        tr.g.setAttribute('transform', `translate(${f1(cam.x * .55 + ph)} 758)`)
-        tr.g.setAttribute('opacity', quiet || ph > 2700 ? 0 : 1)
-      },
-    },
-    { /* the façade */
-      depth: 1,
-      draw: c => {
-        const out = []
-        for (const b of BLOCKS) {
-          const x0 = b.x0, x1 = b.x1
-          /* wall in vertical strips so the hour can move across it */
-          for (let x = x0; x < x1; x += 120) {
-            const w = Math.min(121, x1 - x), wall = lit(b.wall, x + 60), band = lit(b.band, x + 60), trim = lit(b.trim, x + 60), deep = lit(b.deep, x + 60)
-            out.push(`<rect x="${x}" y="${ROOF}" width="${w}" height="${1340 - ROOF}" fill="${wall}"/>`)
-            out.push(`<rect x="${x}" y="${ROOF}" width="${w}" height="${FL0 - ROOF}" fill="${trim}"/><rect x="${x}" y="${FL0 - 8}" width="${w}" height="8" fill="${band}"/>`)
-            for (let f = 0; f < 6; f++) { const y = FL0 + f * FH; out.push(`<rect x="${x}" y="${y + FH - 22}" width="${w}" height="22" fill="${band}"/><rect x="${x}" y="${y + FH - 24}" width="${w}" height="3" fill="${deep}" opacity=".5"/>`) }
-          }
-          /* roof furniture: lift motor rooms and the water tank */
-          for (let x = x0 + 400; x < x1 - 300; x += 1500) { const col = lit(b.trim, x), dk = lit(b.deep, x); out.push(`<rect x="${x}" y="${ROOF - 46}" width="150" height="48" fill="${col}"/><rect x="${x}" y="${ROOF - 46}" width="150" height="6" fill="${dk}"/><rect x="${x + 190}" y="${ROOF - 28}" width="90" height="30" fill="${col}"/>`) }
-          /* gable ends with the block number */
-          for (const [gx, side] of [[x0, 1], [x1 - 70, -1]]) {
-            if (gx < -400 || gx > W + 400) continue
-            const g = lit(b.deep, gx + 35)
-            out.push(`<rect x="${gx}" y="${ROOF - 6}" width="70" height="${1340 - ROOF + 6}" fill="${g}"/><text x="${gx + 35}" y="${ROOF + 120}" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="44" fill="${lit(b.trim, gx)}" text-anchor="middle" writing-mode="tb" letter-spacing="6">${b.num}</text>`)
-          }
-        }
-        /* every bay: a kitchen window, an aircon ledge, the pole rack and the day's washing */
-        for (const B of bays) {
-          const { b, x, y, s } = B, R = rng(Math.floor(s * 1e6)), p = pAt(x + BAY / 2, 1), h = hour(p)
-          const trim = lit(b.trim, x), dk = lit('#24323C', x), r = rainAt(p), dusk = duskAt(p)
-          const wx = x + 38, wy = y + 22, ww = 120, wh = 82
-          /* glass: sky reflection by day, kitchens lit at dusk */
-          const on = dusk > .1 && R() < .55, glass = on ? mix(mix(h.mid, '#3A4A58', .4), '#FFD083', dusk * .95) : mix(h.mid, '#2E3E4C', .45 + r * .2)
-          out.push(`<rect x="${wx - 6}" y="${wy - 6}" width="${ww + 12}" height="${wh + 12}" rx="3" fill="${trim}"/><rect x="${wx}" y="${wy}" width="${ww}" height="${wh}" fill="${glass}"/>`)
-          if (on) out.push(`<rect x="${wx - 16}" y="${wy - 14}" width="${ww + 32}" height="${wh + 30}" rx="16" fill="#FFC872" opacity="${(.16 * dusk).toFixed(2)}"/>`)
-          else out.push(`<path d="M${wx + 10} ${wy + wh - 8}L${wx + 44} ${wy + 8}h18L${wx + 28} ${wy + wh - 8}Z" fill="#FFFFFF" opacity="${(.22 * (1 - r)).toFixed(2)}"/>`)
-          out.push(`<rect x="${wx + ww / 2 - 2}" y="${wy}" width="4" height="${wh}" fill="${trim}"/><rect x="${wx}" y="${wy + 30}" width="${ww}" height="3" fill="${trim}" opacity=".8"/>`)
-          const curtain = R() < .4 || inAt(p) > .5
-          if (curtain) out.push(`<path d="M${wx + 3} ${wy + 3}h${f1(ww * .28)}q-8 ${wh * .5} 4 ${wh - 6}h-${f1(ww * .28 + 4)}z" fill="${mix(LAUNDRY[Math.floor(R() * LAUNDRY.length)], '#FFFFFF', .35)}" opacity=".85"/>`)
-          /* aircon compressor on its ledge, every other bay */
-          if (R() < .42) { const ax = x + 170, ay = y + 58; out.push(`<rect x="${ax}" y="${ay}" width="54" height="40" rx="3" fill="${lit('#EEF0EE', ax)}"/><circle cx="${ax + 22}" cy="${ay + 20}" r="13" fill="none" stroke="${lit('#A9B0B4', ax)}" stroke-width="2.4"/><rect x="${ax - 4}" y="${ay + 40}" width="62" height="5" fill="${dk}" opacity=".5"/>`) }
-          /* pots on the sill */
-          if (R() < .3) { const px = wx + 14 + R() * 70; out.push(`<path d="M${f1(px)} ${wy + wh + 4}h18l-3 12h-12z" fill="#B5654A"/><circle cx="${f1(px + 9)}" cy="${wy + wh}" r="10" fill="${lit('#5E9A4E', px)}"/>`) }
-          /* the rack: two brackets and one bamboo pole across the bay, under the sill */
-          const py = y + 122, bam = lit('#CBB585', x), node = lit('#A8915E', x)
-          out.push(`<path d="M${x + 22} ${py - 14}v16M${x + BAY - 22} ${py - 14}v16" stroke="${dk}" stroke-width="4" opacity=".7"/>`)
-          out.push(`<rect x="${x + 6}" y="${py - 3}" width="${BAY - 12}" height="7" rx="3.5" fill="${bam}"/><path d="M${x + 60} ${py - 3}v7M${x + 130} ${py - 3}v7M${x + 196} ${py - 3}v7" stroke="${node}" stroke-width="2"/>`)
-          /* the washing: none at the rain stop (pulled in) and fewer at dusk; the live layer adds the ones that move */
-          if (B.live) continue
-          const keep = inAt(p) > .3 ? 0 : dusk > .5 ? .25 : .82
-          let cx = x + 34
-          while (cx < x + BAY - 30) {
-            const kind = Math.floor(R() * 6), wid = [96, 74, 58, 52, 66, 92][kind]
-            if (cx + wid / 2 > x + BAY - 14) break
-            if (R() < keep) out.push(cloth(kind, cx + wid / 2, py + 2, LAUNDRY[Math.floor(R() * LAUNDRY.length)], R))
-            cx += wid + 6
-          }
-        }
-        return out.join('')
-      },
-      live: () => {
-        const out = []
-        /* sunbirds: two near every stop, flitting between poles */
-        const R = rng(77)
-        for (let k = 0; k < NS; k++) for (let j = 0; j < 2; j++) {
-          const x = k * STOP + 520 + R() * 1200, f = 1 + Math.floor(R() * 3)
-          out.push(`<g class="bird" data-x="${f1(x)}" data-y="${FL0 + f * FH + 112}" data-k="${(R() * 20).toFixed(2)}" data-dx="${f1((R() < .5 ? -1 : 1) * (BAY + R() * BAY))}" data-dy="${R() < .5 ? -FH : 0}">
-            <g class="bb"><path d="M-9 -2q2-10 12-8q8 2 7 10q-6 6-14 4z" fill="#7E8F3A"/><path d="M-6 2q6 6 14 0q-2 6-8 7q-5-1-6-7z" fill="#F2C94C"/><path d="M10 -5l9 3-9 1z" fill="#3A2E22"/><circle cx="5" cy="-5" r="1.4" fill="#1A1410"/><path class="wing" d="M-4 -4q-8-8-14-2q6 4 14 4z" fill="#5F6E28"/></g></g>`)
-        }
-        /* a towel that slips one peg every 37 s and is clipped back */
-        for (const B of bays.filter(b => b.live)) out.push(`<g class="slip" data-x="${B.x + BAY / 2}" data-y="${B.y + 124}" data-k="${(B.s * 30).toFixed(1)}"><g class="tw"><rect x="-34" y="0" width="68" height="84" rx="2" fill="${LAUNDRY[1 + Math.floor(B.s * 10)]}"/><rect x="-34" y="70" width="68" height="4" fill="#00000030"/><rect x="-34" y="76" width="68" height="2" fill="#00000030"/></g>${peg(-28, 0)}<g class="pr">${peg(28, 0)}</g></g>`)
-        /* the cat on block 214's parapet, the uncle with his kopi in block 216 */
-        out.push(`<g class="cat" transform="translate(${2 * STOP + 1280} ${ROOF})" fill="#3A3330"><ellipse cx="0" cy="-10" rx="16" ry="10"/><circle cx="13" cy="-22" r="8"/><path d="M7 -28l2-8 5 6zM15 -29l4-7 2 8z"/><path class="tail" d="M-14 -6C-30 -6-30 -20-24 -28" fill="none" stroke="#3A3330" stroke-width="4" stroke-linecap="round"/></g>`)
-        const ub = bays.find(b => b.b.num === '216' && b.f === 1 && b.x > 8 * STOP + 1300) || bays[0]
-        out.push(`<g class="uncle" transform="translate(${ub.x + 38} ${ub.y + 22})"><rect width="120" height="82" fill="#3A4A58" opacity=".55"/><circle cx="64" cy="40" r="14" fill="#7A5A44"/><path d="M42 82q0-28 22-28t22 28z" fill="#FFFFFF" opacity=".9"/><g class="cup"><rect x="84" y="50" width="12" height="14" rx="2" fill="#FFFFFF"/><path d="M96 54q6 0 6 4t-6 4" fill="none" stroke="#FFFFFF" stroke-width="2"/></g></g>`)
-        /* the window that lights late, at dusk */
-        const lb = bays.find(b => b.b.num === '216' && b.f === 2 && b.x > 11 * STOP + 1100) || bays[0]
-        out.push(`<g class="late" opacity="0"><rect x="${lb.x + 22}" y="${lb.y + 8}" width="152" height="112" rx="16" fill="#FFC872" opacity=".2"/><rect x="${lb.x + 38}" y="${lb.y + 22}" width="120" height="82" fill="#FFD58C"/><rect x="${lb.x + 96}" y="${lb.y + 22}" width="4" height="82" fill="#FFF1E6"/></g>`)
-        return out.join('')
-      },
-      tick(node, t, still, cam, p, v) {
-        const S = node.__f || (node.__f = { birds: [...node.querySelectorAll('.bird')].map(g => ({ g, bb: g.querySelector('.bb'), wing: g.querySelector('.wing'), x: +g.dataset.x, y: +g.dataset.y, k: +g.dataset.k, dx: +g.dataset.dx, dy: +g.dataset.dy })), slips: [...node.querySelectorAll('.slip')].map(g => ({ g, tw: g.querySelector('.tw'), pr: g.querySelector('.pr'), k: +g.dataset.k })), tail: node.querySelector('.cat .tail'), cup: node.querySelector('.uncle .cup'), late: node.querySelector('.late'), init: false })
-        if (!S.init) { S.init = true; for (const s of S.slips) s.g.setAttribute('transform', `translate(${s.g.dataset.x} ${s.g.dataset.y})`) }
-        const quiet = v?.el?.id === 's6', tt = still ? 3 : t, rain = rainAt(p), dusk = duskAt(p)
-        const near = b => Math.abs(b.x - (cam.x + VW / 2)) < 1300
-        for (const b of S.birds) {
-          if (quiet || rain > .3 || dusk > .6 || !near(b)) { b.g.setAttribute('opacity', 0); continue }
-          /* perch 4.2 s (a bob, a wing flick), flit .7 s on an arc to the next pole, perch, flit back */
-          const per = 9.8, u = ((tt + b.k) % per) / per, seg = u < .43 ? 0 : u < .5 ? 1 : u < .93 ? 2 : 3
-          const q = seg === 1 ? (u - .43) / .07 : seg === 3 ? (u - .93) / .07 : 0
-          let x = b.x, y = b.y, flip = b.dx > 0 ? 1 : -1
-          if (seg === 1) { x += b.dx * q; y += b.dy * q - 70 * Math.sin(Math.PI * q) }
-          else if (seg === 2) { x += b.dx; y += b.dy; flip = -flip }
-          else if (seg === 3) { x += b.dx * (1 - q); y += b.dy * (1 - q) - 70 * Math.sin(Math.PI * q); flip = -flip }
-          const bob = seg === 0 || seg === 2 ? Math.max(0, Math.sin(tt * 5 + b.k)) * 2 : 0
-          b.g.setAttribute('opacity', 1)
-          b.g.setAttribute('transform', `translate(${f1(x)} ${f1(y - 10 - bob)})`)
-          b.bb.setAttribute('transform', `scale(${flip} 1)`)
-          b.wing.setAttribute('transform', seg === 1 || seg === 3 ? `rotate(${f1(Math.sin(tt * 40) * 30)})` : '')
-        }
-        for (const s of S.slips) {   /* the right peg slips, the towel swings on its left peg, and it is clipped back 2.4 s later */
-          const u = still || quiet ? 0 : (tt + s.k) % 37, sw = u > 30 && u < 32.4 ? 1 : 0, e = sw ? Math.min(1, (u - 30) / .25) : 0
-          const ang = sw ? 14 * e + 3 * Math.sin((u - 30) * 6) * Math.exp(-(u - 30) * 1.6) : 0
-          s.tw.setAttribute('transform', `rotate(${f1(ang)} -28 0)`)
-          s.pr.setAttribute('transform', sw ? `translate(${f1(-4 * e)} ${f1(30 * e)}) rotate(${f1(40 * e)} 28 0)` : '')
-          if (!sw && !quiet) s.tw.setAttribute('transform', `rotate(${f1(Math.sin(tt * 1.1 + s.k) * .8)} 0 0)`)
-        }
-        S.tail.setAttribute('d', `M-14 -6C-30 -6 ${f1(-30 + 5 * Math.sin(tt * 1.6))} -20 ${f1(-24 + 6 * Math.sin(tt * 1.6 + .7))} -28`)
-        const sip = (tt % 12) > 10.4 ? 1 : 0   /* the uncle lifts his kopi every 12 s */
-        S.cup.setAttribute('transform', sip ? 'translate(-18 -22) rotate(-30 90 57)' : '')
-        S.late.setAttribute('opacity', (dusk * sstep(4, 6, still ? 12 : t)).toFixed(2))
-      },
-    },
-  ]
-  /* mark one towel near the middle of each stop as the live one that slips */
-  for (let k = 1; k < NS; k += 3) { const c = k * STOP + VW / 2 + 380, B = bays.filter(b => b.f === 2).sort((a, b) => Math.abs(a.x - c) - Math.abs(b.x - c))[0]; if (B) B.live = true }
-
-  Pack.pan.scene({ width: W, seed: 7, lift: .02, entry: 0, printT: 14, sky, skyTop: p => { const h = hour(p); return `${h.top} ${h.top} ${h.mid}` }, planes })
-
-  window.BLK = Object.assign(window.BLK || {}, {
-    STOP, W, hour, ROOF, FL0, FH, BAY, mix, rainAt, duskAt,
-    stop: (id, o = {}) => Pack.pan.stop(id, { x: (+id.slice(1)) * STOP, ...o }),
-  })
 })()
 ;
 </script>
@@ -15048,59 +13462,34 @@ Pack.pan.stop('s59', { x: 0 })
 })() } catch (e) { setTimeout(() => { throw e }) }
 </script>
 <script>
-/* 60-pan-hdb.html */
-;try { (() => {
-V2.stop('s60', { x: 0 })
-})() } catch (e) { setTimeout(() => { throw e }) }
-</script>
-<script>
-/* 61-pan-laundry.html */
-;try { (() => {
-BLK.stop('s61')
-})() } catch (e) { setTimeout(() => { throw e }) }
-</script>
-<script>
-/* 62-pan-school.html */
-;try { (() => {
-Pack.pan.stop('s62', { x: School.STOPS[1] })
-})() } catch (e) { setTimeout(() => { throw e }) }
-</script>
-<script>
-/* 63-pan-street.html */
-;try { (() => {
-Street.config({ word: 'Lumen' })
-Pack.pan.stop('s63', { x: Street.STOPS[1] })
-})() } catch (e) { setTimeout(() => { throw e }) }
-</script>
-<script>
-/* 64-point-field.html */
+/* 60-point-field.html */
 ;try { (() => {
 const PF = Pack['point-field']
-const logo = PF.fig.lockup(document.querySelector('#s64 svg.mark'), `Lumen`, { box: { x: 170, y: 250, w: 1580, h: 470 }, size: 400, count: 2200 })
-PF.slide('s64', {
+const logo = PF.fig.lockup(document.querySelector('#s60 svg.mark'), `Lumen`, { box: { x: 170, y: 250, w: 1580, h: 470 }, size: 400, count: 2200 })
+PF.slide('s60', {
   place: PF.fill(logo, { c: (p, g) => g === 0 ? 1 : p.k, a: p => p.k === 0 ? .9 : 1, order: 'random', d: 'wave-x' }),
   sweep: { every: 8, dur: 1.9, angle: 16, width: 140, gain: .9, phase: 2.5 },
 })
 })() } catch (e) { setTimeout(() => { throw e }) }
 </script>
 <script>
-/* 65-powers-of-ten.html */
+/* 61-powers-of-ten.html */
 ;try { (() => {
 const P = Pack['powers-of-ten'], world = P.world()
 const s = .3, cam = { s, x0: -1180 / s, y0: -600 / s }   // the island's centre at screen (1180, 600)
 const cp = world.coastPoint(.55), [x, y] = P.toScreen(cam, cp[0], cp[1])
 // the bracket marks where the next slide goes (its view is about 1920 / 27 px wide here; the bracket is drawn larger so it reads)
-Object.assign(document.querySelector('#s65 .cy-powers-of-ten-vf').style, { left: x - 78 + 'px', top: y - 52 + 'px' })
-P.view('s65', cam, {
+Object.assign(document.querySelector('#s61 .cy-powers-of-ten-vf').style, { left: x - 78 + 'px', top: y - 52 + 'px' })
+P.view('s61', cam, {
   frame(g, t, k) { P.clouds(g, k.still ? 20 : t, { speed: 6, alpha: .12 }) },
 })
 })() } catch (e) { setTimeout(() => { throw e }) }
 </script>
 <script>
-/* 68-stitch-field.html */
+/* 64-stitch-field.html */
 ;try { (() => {
 const SF = Pack['stitch-field']
-SF.slide('s68', {
+SF.slide('s64', {
   d: 'wave-y',
   cells: () => {
     const word = SF.text(`Lumen`, { c: 5, r: 3, cols: 86, rows: 14 }, { k: 'cream', cover: .5, spacing: .06, font: 'system-ui', weight: 800 })
@@ -15113,17 +13502,17 @@ SF.slide('s68', {
 })() } catch (e) { setTimeout(() => { throw e }) }
 </script>
 <script>
-/* 69-traveller.html */
+/* 65-traveller.html */
 ;try { (() => {
-Pack.traveller.spot('s69', { x: 1440, y: 330, ground: 560, rot: -6 })
+Pack.traveller.spot('s65', { x: 1440, y: 330, ground: 560, rot: -6 })
 })() } catch (e) { setTimeout(() => { throw e }) }
 </script>
 <script>
-/* 70-two-dots.html */
+/* 66-two-dots.html */
 ;try { (() => {
 const D = { cx: 640, y: 880, w: 200, h: 390 }
 const inDoor = (x, y) => { const r = D.w / 2 + 9, top = D.y - D.h + D.w / 2; if (y > D.y + 6 || Math.abs(x - D.cx) > r) return false; return y >= top || Math.hypot(x - D.cx, y - top) < r }
-TD.slide('s70', {
+TD.slide('s66', {
   shape: () => [
     ...TD.rect(380, 372, 520, 508, 15, 0, inDoor),
     ...TD.door(D.cx, D.y, D.w, D.h, 11, 1),
